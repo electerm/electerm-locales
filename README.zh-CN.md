@@ -73,6 +73,7 @@ npm run test
   <a href="https://github.com/electerm/electerm-web-docker">Docker</a> ·
   <a href="https://demo.electerm.org">在线演示</a> ·
   <a href="https://github.com/electerm/electerm-android">Android</a> ·
+  <a href="https://play.google.com/store/apps/details?id=org.electerm.electerm">Google Play</a> ·
   <a href="https://github.com/electerm/electerm-harmony">鸿蒙</a> ·
   <a href="https://appgallery.huawei.com/app/detail?id=org.electerm.electerm">华为应用市场</a> ·
   <a href="https://www.microsoft.com/store/apps/9NCN7272GTFF">微软商店</a> ·
