@@ -224,6 +224,7 @@ const lang = {
   setting: {
     new: 'Nowy',
     settings: 'Ustawienia',
+    advanced: 'Zaawansowane',
     common: 'Ogólne',
     hotkeyNotOk: 'Skrót nie może zostać zarejestrowany, użyj innego',
     saved: 'Zapisano',

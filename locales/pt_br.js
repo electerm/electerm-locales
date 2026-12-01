@@ -225,6 +225,7 @@ const lang = {
 
     new: 'novo',
     settings: 'configurações',
+    advanced: 'Avançado',
     common: 'comum',
     hotkeyNotOk: 'tecla de atalho não pode ser registrada, tente outra.',
     saved: 'salvo',

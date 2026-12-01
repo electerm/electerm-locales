@@ -224,6 +224,7 @@ const lang = {
   setting: {
     new: 'new',
     settings: 'settings',
+    advanced: 'advanced',
     common: 'General',
     hotkeyNotOk: 'Couldn’t register this shortcut. Choose another one.',
     saved: 'saved',

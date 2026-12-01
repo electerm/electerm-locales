@@ -225,6 +225,7 @@ const lang = {
 
     new: '新建',
     settings: '設定',
+    advanced: '進階',
     common: '環境設定',
     hotkeyNotOk: '這個快捷鍵無法使用，請換一個試試',
     saved: '已儲存',

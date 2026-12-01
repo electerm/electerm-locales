@@ -225,6 +225,7 @@ const lang = {
 
     new: '새로 만들기',
     settings: '설정',
+    advanced: '고급',
     common: '일반',
     hotkeyNotOk: '이 단축키는 사용할 수 없습니다. 다른 키를 사용해주세요.',
     saved: '저장됨',

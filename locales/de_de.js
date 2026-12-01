@@ -212,6 +212,7 @@ const lang = {
 
     new: 'Neu',
     settings: 'Einstellungen',
+    advanced: 'Erweitert',
     common: 'Allgemein',
     hotkeyNotOk: 'Hotkey ist nicht verfügbar',
     saved: 'Gespeichert',

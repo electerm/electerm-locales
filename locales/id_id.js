@@ -224,6 +224,7 @@ const lang = {
   setting: {
     new: 'baru',
     settings: 'pengaturan',
+    advanced: 'Lanjutan',
     common: 'umum',
     hotkeyNotOk: 'hotkey tidak dapat didaftarkan, harap gunakan yang lain',
     saved: 'tersimpan',

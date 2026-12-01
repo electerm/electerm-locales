@@ -226,6 +226,7 @@ const lang = {
 
     new: 'nuevo',
     settings: 'ajustes',
+    advanced: 'Avanzado',
     common: 'general',
     hotkeyNotOk: 'la tecla de acceso rápido no puede ser registrada, por favor use otra',
     saved: 'Guardado',

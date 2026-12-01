@@ -225,6 +225,7 @@ const lang = {
 
     new: 'Nouveau',
     settings: 'Paramètres',
+    advanced: 'Avancé',
     common: 'Général',
     hotkeyNotOk: 'Le raccourci ne peut pas être utilisé, veuillez en choisir un autre',
     saved: 'Enregistré',

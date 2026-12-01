@@ -225,6 +225,7 @@ const lang = {
 
     new: '新建',
     settings: '设置',
+    advanced: '高级',
     common: '通用',
     hotkeyNotOk: '快捷键无法使用，请换一个试试',
     saved: '已保存',

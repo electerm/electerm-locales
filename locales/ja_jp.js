@@ -225,6 +225,7 @@ const lang = {
 
     new: '新規',
     settings: '設定',
+    advanced: '詳細設定',
     common: '一般',
     hotkeyNotOk: 'ホットキーは登録できません。別のホットキーを使用してください',
     saved: '保存',

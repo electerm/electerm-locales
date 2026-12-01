@@ -224,6 +224,7 @@ const lang = {
   setting: {
     new: 'új',
     settings: 'beállítások',
+    advanced: 'Speciális',
     common: 'általános',
     hotkeyNotOk: 'A gyorsbillentyű nem regisztrálható. Válassz másikat.',
     saved: 'mentve',

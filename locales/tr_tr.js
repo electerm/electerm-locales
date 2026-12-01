@@ -225,6 +225,7 @@ const lang = {
 
     new: 'yeni',
     settings: 'ayarlar',
+    advanced: 'Gelişmiş',
     common: 'genel',
     hotkeyNotOk: 'bu kısayol kullanılamıyor, lütfen başka bir kısayol kullanın',
     saved: 'kaydedildi',
