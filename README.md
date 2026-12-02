@@ -54,6 +54,7 @@ Make sure you run `npm run test` before push.
 - 🇮🇩 [Bahasa Indonesia](locales/id_id.js): [@hazekezia](https://github.com/hazekezia)
 - 🇵🇱 [Polski](locales/pl_pl.js): [@milocha](https://github.com/milocha)
 - 🇭🇺 [Magyar](locales/hu_hu.js): [@palsanyi](https://github.com/palsanyi)
+- 🇺🇦 [Українська](locales/uk_ua.js): [@ArtikTheOnlyOne](https://github.com/ArtikTheOnlyOne)
 
 ## Contributors
 
