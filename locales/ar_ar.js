@@ -244,6 +244,7 @@ const lang = {
     hotkeyDesc: 'مفتاح التشغيل السريع للنظام (إعادة النافذة إلى الأمام)',
     timeoutDesc: 'مهلة ssh / sftp (بالملي ثانية)',
     scrollBackDesc: 'خطوط التمرير',
+    scrollOnEraseInDisplay: 'الاحتفاظ بمحتوى الشاشة في سجل التمرير عند مسحها',
     language: 'لغة',
     copyWhenSelect: 'انسخ النص المحدد عند التحديد',
     rightClickSelectsWord: 'انقر بزر الماوس الأيمن فوق كلمة للتحديد التلقائي',

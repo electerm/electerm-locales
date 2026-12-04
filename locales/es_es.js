@@ -245,6 +245,7 @@ const lang = {
     hotkeyDesc: 'tecla de acceso directo del sistema (traer la ventana de nuevo al frente)',
     timeoutDesc: 'ssh/sftp tiempo de espera (en milisegundos)',
     scrollBackDesc: 'líneas de retroceso',
+    scrollOnEraseInDisplay: 'Conservar el contenido de la pantalla en el historial de desplazamiento al borrarla',
     language: 'Idioma',
     copyWhenSelect: 'Copiar el texto al seleccionarlo',
     rightClickSelectsWord: 'Seleccionar una palabra con el clic derecho',

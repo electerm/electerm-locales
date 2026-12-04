@@ -244,6 +244,7 @@ const lang = {
     hotkeyDesc: 'Системная горячая клавиша(выносит окно на передний план)',
     timeoutDesc: 'SSH/SFTP таймаут(в миллисекундах)',
     scrollBackDesc: 'Буфер строк',
+    scrollOnEraseInDisplay: 'Сохранять содержимое экрана в истории прокрутки при очистке',
     language: 'Язык',
     copyWhenSelect: 'Копировать при выделении',
     rightClickSelectsWord: 'Правая кнопка мыши автоматически выделяет слово',

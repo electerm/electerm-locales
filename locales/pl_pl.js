@@ -243,6 +243,7 @@ const lang = {
     hotkeyDesc: 'Skrót systemowy (przywraca okno na wierzch)',
     timeoutDesc: 'Timeout SSH/SFTP (w milisekundach)',
     scrollBackDesc: 'Liczba linii przewijania',
+    scrollOnEraseInDisplay: 'Zachowuj zawartość ekranu w historii przewijania podczas czyszczenia ekranu',
     language: 'Język',
     copyWhenSelect: 'Kopiuj zaznaczony tekst po zaznaczeniu',
     rightClickSelectsWord: 'Prawy przycisk automatycznie zaznacza słowo',

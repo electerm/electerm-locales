@@ -244,6 +244,7 @@ const lang = {
     hotkeyDesc: 'Raccourci pour afficher l\'application',
     timeoutDesc: 'Délai d\'attente ssh/sftp (en millisecondes)',
     scrollBackDesc: 'Lignes de défilement',
+    scrollOnEraseInDisplay: 'Conserver le contenu de l’écran dans l’historique de défilement lors de son effacement',
     language: 'Langue',
     copyWhenSelect: 'Copier dans le presse-papier lors de la sélection',
     rightClickSelectsWord: 'Clic droit sélectionne autmatiquement le mot',

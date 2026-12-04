@@ -244,6 +244,7 @@ const lang = {
     hotkeyDesc: 'システムホットキー（ウィンドウを前面に戻す）',
     timeoutDesc: 'ssh / sftpタイムアウト時間（ミリ秒）',
     scrollBackDesc: '端末の表示行を保留',
+    scrollOnEraseInDisplay: '画面クリア時に表示内容をスクロールバック履歴に残す',
     language: '言語',
     copyWhenSelect: 'テキストを選択した時に自動的にコピー',
     rightClickSelectsWord: '右クリックして単語を自動的に選択',

@@ -244,6 +244,7 @@ const lang = {
     hotkeyDesc: '系統快捷鍵（將視窗帶至最前方）',
     timeoutDesc: 'SSH/SFTP 連線逾時（毫秒）',
     scrollBackDesc: '保留顯示行數',
+    scrollOnEraseInDisplay: '清除畫面時將畫面內容保留在捲動緩衝區中',
     language: '介面語言',
     copyWhenSelect: '選取文字之後自動複製到剪貼簿',
     rightClickSelectsWord: '右鍵自動選取單字',

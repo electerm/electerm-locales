@@ -231,6 +231,7 @@ const lang = {
     hotkeyDesc: 'System Hotkey(Bringe das Fenster zurück)',
     timeoutDesc: 'SSH/SFTP Timeout(in Millisekunden)',
     scrollBackDesc: 'Scrollback-Größe(in Zeilen)',
+    scrollOnEraseInDisplay: 'Bildschirminhalt beim Löschen im Scrollback-Puffer behalten',
     language: 'Sprache',
     copyWhenSelect: 'Kopieren wenn ausgewählt',
     rightClickSelectsWord: 'Rechtsklick wählt Wort aus',

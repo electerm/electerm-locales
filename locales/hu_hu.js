@@ -243,6 +243,7 @@ const lang = {
     hotkeyDesc: 'rendszerszintű gyorsbillentyű (ablak előtérbe hozása)',
     timeoutDesc: 'SSH/SFTP-időtúllépés (ezredmásodperc)',
     scrollBackDesc: 'visszagörgetési sorok száma',
+    scrollOnEraseInDisplay: 'A képernyő tartalmának megőrzése a visszagörgetési előzményekben képernyőtörléskor',
     language: 'nyelv',
     copyWhenSelect: 'kijelölt szöveg automatikus másolása',
     rightClickSelectsWord: 'szó automatikus kijelölése jobb kattintáskor',

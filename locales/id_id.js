@@ -243,6 +243,7 @@ const lang = {
     hotkeyDesc: 'hotkey sistem (membawa jendela ke depan)',
     timeoutDesc: 'waktu habis ssh/sftp (dalam milidetik)',
     scrollBackDesc: 'baris scrollback',
+    scrollOnEraseInDisplay: 'Simpan isi layar dalam riwayat gulir saat layar dibersihkan',
     language: 'bahasa',
     copyWhenSelect: 'salin teks yang dipilih saat memilih',
     rightClickSelectsWord: 'klik kanan otomatis memilih kata',

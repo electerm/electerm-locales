@@ -244,6 +244,7 @@ const lang = {
     hotkeyDesc: '系统快捷键(重新把窗口带到最前面)',
     timeoutDesc: 'SSH/SFTP 连接超时（毫秒）',
     scrollBackDesc: '保留终端显示行数',
+    scrollOnEraseInDisplay: '清屏时将屏幕内容保留在滚动缓冲区中',
     language: '语言',
     copyWhenSelect: '选中文字后自动拷贝到剪贴板',
     rightClickSelectsWord: '右键自动选择单词',

@@ -244,6 +244,7 @@ const lang = {
     hotkeyDesc: 'teclas de atalho do sistema(traga a janela de volta para frente)',
     timeoutDesc: 'ssh/sftp timeout(em milisegundos)',
     scrollBackDesc: 'linhas de rolagem',
+    scrollOnEraseInDisplay: 'Preservar o conteúdo da tela no histórico de rolagem ao limpá-la',
     language: 'língua',
     copyWhenSelect: 'copiar texto selecionado quando selecionar',
     rightClickSelectsWord: 'Selecionar a palavra com o botão direito',

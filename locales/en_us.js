@@ -243,6 +243,7 @@ const lang = {
     hotkeyDesc: 'System shortcut to bring the window to the front',
     timeoutDesc: 'SSH/SFTP connection timeout (ms)',
     scrollBackDesc: 'scrollback lines',
+    scrollOnEraseInDisplay: 'Preserve scrollback on screen clear',
     language: 'language',
     copyWhenSelect: 'Copy text when selected',
     rightClickSelectsWord: 'Select a word on right-click',

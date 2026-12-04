@@ -244,6 +244,7 @@ const lang = {
     hotkeyDesc: 'sistem kısayolu (pencereyi öne getir)',
     timeoutDesc: 'ssh/sftp zaman aşımı (milisaniye)',
     scrollBackDesc: 'kaydırılabilecek satır miktarı',
+    scrollOnEraseInDisplay: 'Ekran temizlendiğinde içeriğini kaydırma geçmişinde sakla',
     language: 'dil',
     copyWhenSelect: 'seçilen metni kopyala',
     rightClickSelectsWord: 'sağ tık ile kelimeyi otomatik seç',

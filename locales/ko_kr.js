@@ -244,6 +244,7 @@ const lang = {
     hotkeyDesc: '시스템 단축키(창을 앞으로 모두 가져오기)',
     timeoutDesc: 'SSH/SFTP 타임아웃(밀리초)',
     scrollBackDesc: '스크롤 버퍼 라인 수',
+    scrollOnEraseInDisplay: '화면을 지울 때 표시된 내용을 스크롤백 버퍼에 보관',
     language: '언어',
     copyWhenSelect: '선택한 텍스트를 자동으로 복사',
     rightClickSelectsWord: '마우스 오른쪽 버튼 클릭으로 단어 자동 선택',
