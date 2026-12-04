@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: 'закрити вкладки справа',
     newTab: 'нова вкладка',
     duplicate: 'створити копію',
+    newTabOnSameConnection: 'Нова вкладка в тому самому з’єднанні',
     rename: 'перейменувати',
     openNewTerm: 'відкрити новий термінал',
     sessions: 'сесії',

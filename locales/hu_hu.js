@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: 'jobb oldali lapok bezárása',
     newTab: 'új lap',
     duplicate: 'másolat készítése',
+    newTabOnSameConnection: 'Új lap ugyanazon a kapcsolaton',
     rename: 'átnevezés',
     openNewTerm: 'új terminál megnyitása',
     sessions: 'munkamenetek',

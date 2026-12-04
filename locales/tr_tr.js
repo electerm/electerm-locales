@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: 'sağdaki sekmeleri kapat',
     newTab: 'yeni sekme',
     duplicate: 'çoğalt',
+    newTabOnSameConnection: 'Aynı bağlantıda yeni sekme',
     rename: 'yeniden adlandır',
     openNewTerm: 'yeni terminal aç',
     sessions: 'oturumlar',

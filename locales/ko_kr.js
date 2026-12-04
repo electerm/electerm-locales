@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: '우측 탭 닫기',
     newTab: '새 탭',
     duplicate: '복제',
+    newTabOnSameConnection: '같은 연결로 새 탭 열기',
     rename: '이름 바꾸기',
     openNewTerm: '새 터미널 열기',
     sessions: '세션',

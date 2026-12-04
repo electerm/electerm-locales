@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: 'close tabs on the right',
     newTab: 'new tab',
     duplicate: 'duplicate',
+    newTabOnSameConnection: 'New Tab on Same Connection',
     rename: 'rename',
     openNewTerm: 'open new terminal',
     sessions: 'sessions',

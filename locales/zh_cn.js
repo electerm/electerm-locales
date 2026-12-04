@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: '关闭右侧连接',
     newTab: '新建连接',
     duplicate: '复制',
+    newTabOnSameConnection: '使用当前连接打开新标签页',
     rename: '重命名',
     openNewTerm: '打开新连接',
     sessions: '连接',

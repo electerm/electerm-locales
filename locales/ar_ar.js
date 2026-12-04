@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: 'إغلاق علامات التبويب على اليمين',
     newTab: 'علامة تبويب جديدة',
     duplicate: 'تكرير',
+    newTabOnSameConnection: 'فتح علامة تبويب جديدة باستخدام الاتصال نفسه',
     rename: 'إعادة تسمية',
     openNewTerm: 'فتح طرفية جديدة',
     sessions: 'الجلسات',

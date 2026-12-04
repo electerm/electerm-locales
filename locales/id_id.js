@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: 'tutup tab di kanan',
     newTab: 'tab baru',
     duplicate: 'duplikat',
+    newTabOnSameConnection: 'Tab baru pada koneksi yang sama',
     rename: 'ubah nama',
     openNewTerm: 'buka terminal baru',
     sessions: 'sesi',

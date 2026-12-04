@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: 'Fechar abas à direita',
     newTab: 'Nova aba',
     duplicate: 'duplicar',
+    newTabOnSameConnection: 'Nova aba na mesma conexão',
     rename: 'renomear',
     openNewTerm: 'abrir novo terminal',
     sessions: 'Sessões',

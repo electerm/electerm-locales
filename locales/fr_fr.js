@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: 'Fermer les onglets à droite',
     newTab: 'Nouvel onglet',
     duplicate: 'Dupliquer',
+    newTabOnSameConnection: 'Nouvel onglet sur la même connexion',
     rename: 'Renommer',
     openNewTerm: 'Ouvrir un nouveau terminal',
     sessions: 'sessions',

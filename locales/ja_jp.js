@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: '右のタブを終了',
     newTab: '新規タブ',
     duplicate: '複製',
+    newTabOnSameConnection: '同じ接続で新しいタブを開く',
     rename: '名前を変更',
     openNewTerm: '新しい接続を開く',
     sessions: 'セッション',

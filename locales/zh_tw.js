@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: '關閉右邊所有分頁',
     newTab: '新增分頁',
     duplicate: '複製',
+    newTabOnSameConnection: '使用目前連線開啟新分頁',
     rename: '重新命名',
     openNewTerm: '開啓新的分頁',
     sessions: '連線',

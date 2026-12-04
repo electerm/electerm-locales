@@ -194,6 +194,7 @@ const lang = {
     closeTabRight: 'cerrar pestañas a la derecha',
     newTab: 'nueva pestaña',
     duplicate: 'duplicar',
+    newTabOnSameConnection: 'Nueva pestaña con la misma conexión',
     rename: 'renombrar',
     openNewTerm: 'abrir nueva terminal',
     sessions: 'Sesiones',

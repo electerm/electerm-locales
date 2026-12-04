@@ -193,6 +193,7 @@ const lang = {
     closeTabRight: 'Zamknij karty po prawej',
     newTab: 'Nowa karta',
     duplicate: 'Duplikuj',
+    newTabOnSameConnection: 'Nowa karta z tym samym połączeniem',
     rename: 'Zmień nazwę',
     openNewTerm: 'Otwórz nowy terminal',
     sessions: 'Sesje',
