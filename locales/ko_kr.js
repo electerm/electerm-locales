@@ -371,7 +371,7 @@ const lang = {
     cancelAll: '모두 취소',
     upload: '업로드',
     download: '다운로드',
-    downloadToSelectedFolder: '폴더를 선택하여 다운로드…',
+    downloadToSelectedFolder: '폴더를 선택하여 다운로드',
     resume: '재개',
     pause: '일시정지',
     reset: '초기화',

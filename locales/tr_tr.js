@@ -371,7 +371,7 @@ const lang = {
     cancelAll: 'tümünü iptal et',
     upload: 'yükle',
     download: 'indir',
-    downloadToSelectedFolder: 'klasöre indir…',
+    downloadToSelectedFolder: 'klasöre indir',
     resume: 'devam et',
     pause: 'duraklat',
     reset: 'yeniden başlat',

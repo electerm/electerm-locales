@@ -370,7 +370,7 @@ const lang = {
     cancelAll: 'cancel all',
     upload: 'upload',
     download: 'download',
-    downloadToSelectedFolder: 'download to folder…',
+    downloadToSelectedFolder: 'download to folder',
     resume: 'resume',
     pause: 'pause',
     reset: 'reset',
