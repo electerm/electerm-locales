@@ -370,6 +370,7 @@ const lang = {
     cancelAll: 'batalkan semua',
     upload: 'unggah',
     download: 'unduh',
+    downloadToSelectedFolder: 'unduh ke folder…',
     resume: 'lanjutkan',
     pause: 'jeda',
     reset: 'reset',

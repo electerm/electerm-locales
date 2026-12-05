@@ -370,6 +370,7 @@ const lang = {
     cancelAll: 'скасувати всі',
     upload: 'вивантажити',
     download: 'завантажити',
+    downloadToSelectedFolder: 'завантажити до теки…',
     resume: 'відновити',
     pause: 'призупинити',
     reset: 'скинути',

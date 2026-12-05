@@ -371,6 +371,7 @@ const lang = {
     cancelAll: 'すべてをキャンセル',
     upload: 'アップロード',
     download: 'ダウンロード',
+    downloadToSelectedFolder: 'フォルダーを選んでダウンロード…',
     resume: '再開',
     pause: '一時停止',
     reset: 'リセット',

@@ -370,6 +370,7 @@ const lang = {
     cancelAll: 'összes megszakítása',
     upload: 'feltöltés',
     download: 'letöltés',
+    downloadToSelectedFolder: 'Letöltés mappába…',
     resume: 'folytatás',
     pause: 'szüneteltetés',
     reset: 'visszaállítás',
