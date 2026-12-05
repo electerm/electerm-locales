@@ -371,6 +371,7 @@ const lang = {
     cancelAll: '取消所有',
     upload: '上传',
     download: '下载',
+    downloadToSelectedFolder: '下载到文件夹…',
     resume: '继续',
     pause: '暂停',
     reset: '重置',
