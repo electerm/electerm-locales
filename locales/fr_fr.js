@@ -371,7 +371,7 @@ const lang = {
     cancelAll: 'Tout annuler',
     upload: 'Envoyer',
     download: 'Télécharger',
-    downloadToSelectedFolder: 'Télécharger dans un dossier…',
+    downloadToSelectedFolder: 'Télécharger dans un dossier',
     resume: 'Reprendre',
     pause: 'Pause',
     reset: 'Réinitialiser',

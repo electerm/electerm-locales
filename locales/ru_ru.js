@@ -371,7 +371,7 @@ const lang = {
     cancelAll: 'Отменить все',
     upload: 'Загрузить',
     download: 'Скачать',
-    downloadToSelectedFolder: 'Скачать в папку…',
+    downloadToSelectedFolder: 'Скачать в папку',
     resume: 'Возобновить',
     pause: 'Приостановить',
     reset: 'Сбросить',

@@ -357,7 +357,7 @@ const lang = {
     cancelAll: 'Alle abbrechen',
     upload: 'Hochladen',
     download: 'Herunterladen',
-    downloadToSelectedFolder: 'In Ordner herunterladen…',
+    downloadToSelectedFolder: 'In Ordner herunterladen',
     resume: 'Fortsetzen',
     pause: 'Pause',
     reset: 'Zurücksetzen',
