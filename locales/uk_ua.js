@@ -411,6 +411,7 @@ const lang = {
     save: 'зберегти',
     loginScript: 'виконати скрипт',
     loginScriptDelay: 'затримка виконання скрипту',
+    loginScriptPassword: 'пароль сценарію',
     loginScriptTip: 'Виконати скрипт після входу',
     connect: 'підключитися',
     testConnection: 'перевірити з\'єднання',

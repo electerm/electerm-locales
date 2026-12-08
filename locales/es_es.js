@@ -413,6 +413,7 @@ const lang = {
     save: 'guardar',
     loginScript: 'ejecutar script',
     loginScriptDelay: 'retraso al ejecutar el script',
+    loginScriptPassword: 'contraseña del script',
     loginScriptTip: 'ejecutar script después de iniciar sesión',
     connect: 'conectar',
     testConnection: 'Probar conexión',

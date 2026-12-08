@@ -412,6 +412,7 @@ const lang = {
     save: 'kaydet',
     loginScript: 'komut dosyası çalıştır',
     loginScriptDelay: 'komut dosyası gecikmesi',
+    loginScriptPassword: 'komut dosyası parolası',
     loginScriptTip: 'giriş yaptıktan sonra komut dosyasını çalıştır',
     connect: 'bağlan',
     testConnection: 'bağlantıyı test et',

@@ -412,6 +412,7 @@ const lang = {
     save: '儲存',
     loginScript: '登入腳本',
     loginScriptDelay: '登入腳本延遲執行',
+    loginScriptPassword: '腳本所需密碼',
     loginScriptTip: '登入後執行登入腳本',
     connect: '連線',
     testConnection: '測試連線',

@@ -412,6 +412,7 @@ const lang = {
     save: '保存',
     loginScript: 'スクリプトを実行',
     loginScriptDelay: 'スクリプトを遅延実行',
+    loginScriptPassword: 'スクリプトのパスワード',
     loginScriptTip: 'ログイン後にスクリプトを実行',
     connect: '接続',
     testConnection: '接続のテスト',
