@@ -412,6 +412,7 @@ const lang = {
     save: 'حفظ',
     loginScript: 'سكربت الدخول',
     loginScriptDelay: 'تأخير تشغيل سكربت الدخول',
+    loginScriptPassword: 'كلمة مرور السكربت',
     loginScriptTip: 'تشغيل السكربت بعد تسجيل الدخول',
     connect: 'اتصال',
     testConnection: 'اختبار الاتصال',

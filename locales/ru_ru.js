@@ -412,6 +412,7 @@ const lang = {
     save: 'Сохранить',
     loginScript: 'Запустить скрипт',
     loginScriptDelay: 'Задержка запуска скрипта',
+    loginScriptPassword: 'Пароль скрипта',
     loginScriptTip: 'Запустить скрипт после логина',
     connect: 'Соединиться',
     testConnection: 'Проверить соединение',

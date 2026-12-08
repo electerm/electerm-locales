@@ -411,6 +411,7 @@ const lang = {
     save: 'Zapisz',
     loginScript: 'Uruchom skrypt',
     loginScriptDelay: 'Opóźnienie uruchomienia skryptu',
+    loginScriptPassword: 'Hasło skryptu',
     loginScriptTip: 'Uruchom skrypt po zalogowaniu',
     connect: 'Połącz',
     testConnection: 'Sprawdź połączenie',

@@ -397,6 +397,7 @@ const lang = {
     save: 'Speichern',
     loginScript: 'Anmeldeskript',
     loginScriptDelay: 'Anmeldeskript-Verzögerung',
+    loginScriptPassword: 'Skriptpasswort',
     loginScriptTip: 'Anmeldeskript wird nach erfolgreicher SSH-Verbindung ausgeführt',
     connect: 'Verbinden',
     testConnection: 'Verbindung testen',

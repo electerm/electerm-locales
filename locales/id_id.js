@@ -411,6 +411,7 @@ const lang = {
     save: 'simpan',
     loginScript: 'jalankan skrip',
     loginScriptDelay: 'tunda skrip',
+    loginScriptPassword: 'kata sandi skrip',
     loginScriptTip: 'jalankan skrip setelah login',
     connect: 'hubungkan',
     testConnection: 'uji koneksi',

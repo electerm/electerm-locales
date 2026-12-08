@@ -411,6 +411,7 @@ const lang = {
     save: 'mentés',
     loginScript: 'bejelentkezési script futtatása',
     loginScriptDelay: 'script indításának késleltetése',
+    loginScriptPassword: 'a script jelszava',
     loginScriptTip: 'script futtatása a bejelentkezés után',
     connect: 'csatlakozás',
     testConnection: 'kapcsolat tesztelése',
