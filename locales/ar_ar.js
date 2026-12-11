@@ -310,6 +310,7 @@ const lang = {
     disableDeveloperTool: 'تعطيل أداة المطور',
     disableTabIndex: 'إخفاء أرقام علامات التبويب',
     restoreTerminalSessionOnReload: 'استعادة جلسة طرفية عند إعادة التحميل',
+    useTerminalControlledTitle: 'استخدام عنوان يتحكم به الجهاز الطرفي',
     monitorBar: 'شريط المراقبة',
     disableConfirmForLargeClipboardContent: 'تعطيل التأكيد لمحتوى الحافظة الكبير',
     mouseEventsRequireAlt: 'أحداث الماوس تتطلب مفتاح Alt',

@@ -310,6 +310,7 @@ const lang = {
     disableDeveloperTool: '停用開發者工具',
     disableTabIndex: '隱藏分頁編號',
     restoreTerminalSessionOnReload: '重新載入時回復終端連線',
+    useTerminalControlledTitle: '使用終端控制的標題',
     monitorBar: '監控列',
     disableConfirmForLargeClipboardContent: '禁用大段剪貼簿內容貼上確認',
     mouseEventsRequireAlt: '滑鼠事件需要按下 Alt 鍵',

@@ -309,6 +309,7 @@ const lang = {
     disableDeveloperTool: 'disable developer tool',
     disableTabIndex: 'Hide tab numbers',
     restoreTerminalSessionOnReload: 'restore terminal session on reload',
+    useTerminalControlledTitle: 'use terminal controlled title',
     monitorBar: 'monitor bar',
     disableConfirmForLargeClipboardContent: 'disable confirm for large clipboard content',
     mouseEventsRequireAlt: 'mouse event requires alt key',

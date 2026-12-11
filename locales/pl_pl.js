@@ -309,6 +309,7 @@ const lang = {
     disableDeveloperTool: 'Wyłącz narzędzie deweloperskie',
     disableTabIndex: 'Ukryj numery kart',
     restoreTerminalSessionOnReload: 'przywróć sesję terminala przy przeładowaniu',
+    useTerminalControlledTitle: 'użyj tytułu kontrolowanego przez terminal',
     monitorBar: 'pasek monitorowania',
     disableConfirmForLargeClipboardContent: 'wyłącz potwierdzanie dla dużej zawartości schowka',
     mouseEventsRequireAlt: 'zdarzenia myszy wymagają klawisza Alt',

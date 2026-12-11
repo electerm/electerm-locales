@@ -310,6 +310,7 @@ const lang = {
     disableDeveloperTool: '開発者ツールを無効にする',
     disableTabIndex: 'タブ番号を非表示にする',
     restoreTerminalSessionOnReload: 'ターミナルセッションをリロード時に復元',
+    useTerminalControlledTitle: 'ターミナルが制御するタイトルを使用',
     monitorBar: 'モニターバー',
     disableConfirmForLargeClipboardContent: '大きなクリップボード内容の貼り付け確認を無効にする',
     mouseEventsRequireAlt: 'マウスイベントには Alt キーが必要です',

@@ -310,6 +310,7 @@ const lang = {
     disableDeveloperTool: 'geliştirici aracını devre dışı bırak',
     disableTabIndex: 'Sekme numaralarını gizle',
     restoreTerminalSessionOnReload: 'yeniden yüklemede terminal oturumunu geri yükle',
+    useTerminalControlledTitle: 'terminal tarafından kontrol edilen başlığı kullan',
     monitorBar: 'izleme çubuğu',
     disableConfirmForLargeClipboardContent: 'büyük pano içeriği için onayı devre dışı bırak',
     mouseEventsRequireAlt: 'fare olayları Alt tuşunu gerektirir',

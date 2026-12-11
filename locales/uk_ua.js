@@ -309,6 +309,7 @@ const lang = {
     disableDeveloperTool: 'вимкнути інструменти розробника',
     disableTabIndex: 'Приховати номери вкладок',
     restoreTerminalSessionOnReload: 'відновлювати сесію терміналу після перезапуску',
+    useTerminalControlledTitle: 'використовувати заголовок, керований терміналом',
     monitorBar: 'панель моніторингу стану системи',
     disableConfirmForLargeClipboardContent: 'вимкнути підтвердження для великого вмісту буфера обміну',
     mouseEventsRequireAlt: 'вимагати натискання Alt для дій мишею',

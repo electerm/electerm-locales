@@ -309,6 +309,7 @@ const lang = {
     disableDeveloperTool: 'nonaktifkan alat pengembang',
     disableTabIndex: 'Sembunyikan nomor tab',
     restoreTerminalSessionOnReload: 'pulihkan sesi terminal saat muat ulang',
+    useTerminalControlledTitle: 'gunakan judul yang dikontrol terminal',
     monitorBar: 'bilah monitor',
     disableConfirmForLargeClipboardContent: 'nonaktifkan konfirmasi untuk konten papan klip besar',
     mouseEventsRequireAlt: 'peristiwa mouse memerlukan tombol Alt',

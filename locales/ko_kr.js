@@ -310,6 +310,7 @@ const lang = {
     disableDeveloperTool: '개발자 도구 비활성화',
     disableTabIndex: '탭 번호 숨기기',
     restoreTerminalSessionOnReload: '새로 고침 시 터미널 세션 복원',
+    useTerminalControlledTitle: '터미널이 제어하는 제목 사용',
     monitorBar: '모니터 바',
     disableConfirmForLargeClipboardContent: '큰 클립보드 내용 붙여넣기 확인 비활성화',
     mouseEventsRequireAlt: '마우스 이벤트에는 Alt 키가 필요합니다',

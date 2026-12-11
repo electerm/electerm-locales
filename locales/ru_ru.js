@@ -310,6 +310,7 @@ const lang = {
     disableDeveloperTool: 'отключить инструмент разработчика',
     disableTabIndex: 'Скрыть номера вкладок',
     restoreTerminalSessionOnReload: 'восстановить сеанс терминала при перезапуске',
+    useTerminalControlledTitle: 'использовать заголовок, задаваемый терминалом',
     monitorBar: 'панель мониторинга',
     disableConfirmForLargeClipboardContent: 'отключить подтверждение для большого содержимого буфера обмена',
     mouseEventsRequireAlt: 'события мыши требуют клавишу Alt',

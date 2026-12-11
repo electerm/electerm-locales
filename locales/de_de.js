@@ -297,6 +297,7 @@ const lang = {
     disableDeveloperTool: 'Entwicklerwerkzeug deaktivieren',
     disableTabIndex: 'Tabnummern ausblenden',
     restoreTerminalSessionOnReload: 'Terminal-Sitzung beim Neuladen wiederherstellen',
+    useTerminalControlledTitle: 'vom Terminal gesteuerten Titel verwenden',
     monitorBar: 'Monitorleiste',
     disableConfirmForLargeClipboardContent: 'Bestätigung für große Zwischenablageinhalte deaktivieren',
     mouseEventsRequireAlt: 'Mausereignisse erfordern die Alt-Taste',

@@ -311,6 +311,7 @@ const lang = {
     disableDeveloperTool: 'desactivar herramienta de desarrollo',
     disableTabIndex: 'Ocultar los números de las pestañas',
     restoreTerminalSessionOnReload: 'restaurar sesión de terminal al recargar',
+    useTerminalControlledTitle: 'usar título controlado por el terminal',
     monitorBar: 'barra de monitoreo',
     disableConfirmForLargeClipboardContent: 'desactivar la confirmación para contenido grande del portapapeles',
     mouseEventsRequireAlt: 'los eventos del ratón requieren la tecla Alt',

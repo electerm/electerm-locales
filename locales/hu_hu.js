@@ -309,6 +309,7 @@ const lang = {
     disableDeveloperTool: 'fejlesztői eszközök kikapcsolása',
     disableTabIndex: 'Lapok sorszámának elrejtése',
     restoreTerminalSessionOnReload: 'terminál munkamenet visszaállítása újratöltéskor',
+    useTerminalControlledTitle: 'terminál által vezérelt cím használata',
     monitorBar: 'monitor sáv',
     disableConfirmForLargeClipboardContent: 'nagy vágólap-tartalom megerősítésének letiltása',
     mouseEventsRequireAlt: 'az egér eseményeihez Alt billentyű szükséges',

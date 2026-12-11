@@ -310,6 +310,7 @@ const lang = {
     disableDeveloperTool: '禁用开发者工具',
     disableTabIndex: '隐藏标签页编号',
     restoreTerminalSessionOnReload: '在重新加载时恢复终端会话',
+    useTerminalControlledTitle: '使用终端控制的标题',
     monitorBar: '监控栏',
     disableConfirmForLargeClipboardContent: '禁用大段剪贴板内容粘贴确认',
     mouseEventsRequireAlt: '鼠标事件需要按下 Alt 键',
