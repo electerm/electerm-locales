@@ -507,6 +507,18 @@ const lang = {
 
   // terminal themes
   terminalThemes: {
+    list: 'Lista',
+    favorites: 'Kedvencek',
+    filter: 'Szűrő',
+    dark: 'Sötét',
+    light: 'Világos',
+    highContrast: 'Nagy kontraszt',
+    warm: 'Meleg',
+    cool: 'Hideg',
+    neutral: 'Semleges',
+    pastel: 'Pasztell',
+    retro: 'Retró',
+    neon: 'Neon',
     terminalThemes: 'termináltémák',
     export: 'exportálás',
     themeName: 'téma neve',

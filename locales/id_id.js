@@ -507,6 +507,18 @@ const lang = {
 
   // terminal themes
   terminalThemes: {
+    list: 'Daftar',
+    favorites: 'Favorit',
+    filter: 'Filter',
+    dark: 'Gelap',
+    light: 'Terang',
+    highContrast: 'Kontras tinggi',
+    warm: 'Hangat',
+    cool: 'Sejuk',
+    neutral: 'Netral',
+    pastel: 'Pastel',
+    retro: 'Retro',
+    neon: 'Neon',
     terminalThemes: 'tema terminal',
     export: 'ekspor',
     themeName: 'nama tema',

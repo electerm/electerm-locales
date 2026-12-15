@@ -508,6 +508,18 @@ const lang = {
 
   // terminal themes
   terminalThemes: {
+    list: 'Lista',
+    favorites: 'Favoritos',
+    filter: 'Filtro',
+    dark: 'Escuro',
+    light: 'Claro',
+    highContrast: 'Alto contraste',
+    warm: 'Quente',
+    cool: 'Frio',
+    neutral: 'Neutro',
+    pastel: 'Pastel',
+    retro: 'Retrô',
+    neon: 'Neon',
     terminalThemes: 'temas do terminal',
     export: 'exportar',
     themeName: 'nome do tema',

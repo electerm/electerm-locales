@@ -508,6 +508,18 @@ const lang = {
 
   // terminal themes
   terminalThemes: {
+    list: 'Liste',
+    favorites: 'Favoriler',
+    filter: 'Filtre',
+    dark: 'Koyu',
+    light: 'Açık',
+    highContrast: 'Yüksek kontrast',
+    warm: 'Sıcak',
+    cool: 'Soğuk',
+    neutral: 'Nötr',
+    pastel: 'Pastel',
+    retro: 'Retro',
+    neon: 'Neon',
     terminalThemes: 'terminal temaları',
     export: 'dışarı aktar',
     themeName: 'tema adı',

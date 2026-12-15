@@ -508,6 +508,18 @@ const lang = {
 
   // terminal themes
   terminalThemes: {
+    list: 'القائمة',
+    favorites: 'المفضلة',
+    filter: 'تصفية',
+    dark: 'داكن',
+    light: 'فاتح',
+    highContrast: 'تباين عالٍ',
+    warm: 'دافئ',
+    cool: 'بارد',
+    neutral: 'محايد',
+    pastel: 'باستيل',
+    retro: 'ريترو',
+    neon: 'نيون',
     terminalThemes: 'مظاهر الطرفية',
     export: 'تصدير',
     themeName: 'اسم المظهر',

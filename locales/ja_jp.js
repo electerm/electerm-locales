@@ -508,6 +508,18 @@ const lang = {
 
   // terminal themes
   terminalThemes: {
+    list: '一覧',
+    favorites: 'お気に入り',
+    filter: 'フィルター',
+    dark: 'ダーク',
+    light: 'ライト',
+    highContrast: 'ハイコントラスト',
+    warm: '暖色',
+    cool: '寒色',
+    neutral: 'ニュートラル',
+    pastel: 'パステル',
+    retro: 'レトロ',
+    neon: 'ネオン',
     terminalThemes: 'ターミナルテーマ',
     export: '書き出す',
     themeName: 'テーマ名',
