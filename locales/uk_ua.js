@@ -507,6 +507,18 @@ const lang = {
 
   // terminal themes
   terminalThemes: {
+    list: 'Список',
+    favorites: 'Вибране',
+    filter: 'Фільтр',
+    dark: 'Темні',
+    light: 'Світлі',
+    highContrast: 'Висока контрастність',
+    warm: 'Теплі',
+    cool: 'Холодні',
+    neutral: 'Нейтральні',
+    pastel: 'Пастельні',
+    retro: 'Ретро',
+    neon: 'Неонові',
     terminalThemes: 'теми терміналу',
     export: 'експортувати',
     themeName: 'назва теми',

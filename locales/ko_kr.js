@@ -508,6 +508,18 @@ const lang = {
 
   // terminal themes
   terminalThemes: {
+    list: '목록',
+    favorites: '즐겨찾기',
+    filter: '필터',
+    dark: '어둡게',
+    light: '밝게',
+    highContrast: '고대비',
+    warm: '따뜻한 색',
+    cool: '차가운 색',
+    neutral: '중성색',
+    pastel: '파스텔',
+    retro: '레트로',
+    neon: '네온',
     terminalThemes: '터미널 테마',
     export: '내보내기',
     themeName: '테마 이름',

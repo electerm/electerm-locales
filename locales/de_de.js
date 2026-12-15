@@ -490,6 +490,18 @@ const lang = {
   },
 
   terminalThemes: {
+    list: 'Liste',
+    favorites: 'Favoriten',
+    filter: 'Filter',
+    dark: 'Dunkel',
+    light: 'Hell',
+    highContrast: 'Hoher Kontrast',
+    warm: 'Warm',
+    cool: 'Kühl',
+    neutral: 'Neutral',
+    pastel: 'Pastell',
+    retro: 'Retro',
+    neon: 'Neon',
     terminalThemes: 'Terminal-Designs',
     export: 'Exportieren',
     themeName: 'Design-Name',

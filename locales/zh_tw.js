@@ -508,6 +508,18 @@ const lang = {
 
   // terminal themes
   terminalThemes: {
+    list: '列表',
+    favorites: '收藏',
+    filter: '篩選',
+    dark: '深色',
+    light: '淺色',
+    highContrast: '高對比度',
+    warm: '暖色',
+    cool: '冷色',
+    neutral: '中性',
+    pastel: '柔和',
+    retro: '復古',
+    neon: '霓虹',
     terminalThemes: '終端機主題',
     export: '匯出',
     themeName: '主題名稱',
