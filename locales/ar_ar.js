@@ -592,6 +592,7 @@ const lang = {
     autoRun: 'التشغيل التلقائي',
     online: 'عبر الإنترنت',
     selectWidgetToConfigure: 'اختر أداة لتهيئتها',
+    requestFreeWidget: 'ما عليك سوى أن تطلب من مطوّر electerm إنشاء أداة لك مجانًا',
     update: 'تحديث',
     source: 'الشيفرة المصدرية',
     retry: 'إعادة المحاولة',

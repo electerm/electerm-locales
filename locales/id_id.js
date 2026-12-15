@@ -591,6 +591,7 @@ const lang = {
     autoRun: 'jalankan otomatis',
     online: 'daring',
     selectWidgetToConfigure: 'pilih widget untuk dikonfigurasi',
+    requestFreeWidget: 'Minta pembuat electerm membuatkan widget untuk Anda secara gratis',
     update: 'perbarui',
     source: 'kode sumber',
     retry: 'coba lagi',

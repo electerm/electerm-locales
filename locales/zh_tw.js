@@ -592,6 +592,7 @@ const lang = {
     autoRun: '自動執行',
     online: '線上',
     selectWidgetToConfigure: '選擇要設定的小工具',
+    requestFreeWidget: '請 electerm 作者為你免費建立一個小工具',
     update: '更新',
     source: '原始碼',
     retry: '重試',

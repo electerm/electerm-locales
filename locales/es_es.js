@@ -593,6 +593,7 @@ const lang = {
     autoRun: 'ejecución automática',
     online: 'en línea',
     selectWidgetToConfigure: 'selecciona un widget para configurarlo',
+    requestFreeWidget: 'Pídele al autor de electerm que te cree un widget gratis',
     update: 'actualizar',
     source: 'código fuente',
     retry: 'reintentar',

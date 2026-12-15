@@ -591,6 +591,7 @@ const lang = {
     autoRun: 'автозапуск',
     online: 'онлайн',
     selectWidgetToConfigure: 'оберіть віджет для налаштування',
+    requestFreeWidget: 'Попросіть автора electerm безкоштовно створити для вас віджет',
     update: 'оновити',
     source: 'джерело',
     retry: 'повторити',

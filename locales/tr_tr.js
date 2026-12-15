@@ -592,6 +592,7 @@ const lang = {
     autoRun: 'otomatik çalıştırma',
     online: 'çevrimiçi',
     selectWidgetToConfigure: 'yapılandırılacak bir araç seçin',
+    requestFreeWidget: 'electerm geliştiricisinden sizin için ücretsiz bir araç oluşturmasını isteyin',
     update: 'güncelle',
     source: 'kaynak kodu',
     retry: 'yeniden dene',
