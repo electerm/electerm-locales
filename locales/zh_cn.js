@@ -592,6 +592,7 @@ const lang = {
     autoRun: '自动运行',
     online: '在线',
     selectWidgetToConfigure: '选择要配置的小组件',
+    requestFreeWidget: '请 electerm 作者为你免费创建一个小组件',
     update: '更新',
     source: '源码',
     retry: '重试',

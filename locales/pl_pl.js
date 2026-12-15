@@ -591,6 +591,7 @@ const lang = {
     autoRun: 'automatyczne uruchamianie',
     online: 'online',
     selectWidgetToConfigure: 'wybierz widżet do skonfigurowania',
+    requestFreeWidget: 'Poproś autora electerm o bezpłatne stworzenie widżetu dla Ciebie',
     update: 'aktualizuj',
     source: 'kod źródłowy',
     retry: 'spróbuj ponownie',

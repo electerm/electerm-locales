@@ -592,6 +592,7 @@ const lang = {
     autoRun: '自動実行',
     online: 'オンライン',
     selectWidgetToConfigure: '設定するウィジェットを選択',
+    requestFreeWidget: 'electerm の作者にウィジェットの作成を依頼する（無料）',
     update: '更新',
     source: 'ソースコード',
     retry: '再試行',

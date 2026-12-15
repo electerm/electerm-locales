@@ -591,6 +591,7 @@ const lang = {
     autoRun: 'automatikus futtatás',
     online: 'online',
     selectWidgetToConfigure: 'válasszon egy beállítandó widgetet',
+    requestFreeWidget: 'Kérje meg az electerm fejlesztőjét, hogy készítsen Önnek egy widgetet ingyen',
     update: 'frissítés',
     source: 'forráskód',
     retry: 'újrapróbálkozás',

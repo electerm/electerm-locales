@@ -592,6 +592,7 @@ const lang = {
     autoRun: '자동 실행',
     online: '온라인',
     selectWidgetToConfigure: '설정할 위젯을 선택하세요',
+    requestFreeWidget: 'electerm 개발자에게 위젯 제작을 요청하세요 (무료)',
     update: '업데이트',
     source: '소스 코드',
     retry: '다시 시도',
