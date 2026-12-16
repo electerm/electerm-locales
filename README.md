@@ -49,6 +49,7 @@ Make sure you run `npm run test` before push.
 - 🇹🇷 [Türkçe](locales/tr_tr.js): [@Nazım Gediz Aydınoğmuş](https://github.com/gediz)
 - 🇭🇰 [繁體中文](locales/zh_tw.js): [@ycku](https://github.com/ycku)
 - 🇯🇵 [日本語](locales/ja_jp.js): [@hououinkami](https://github.com/hououinkami)
+- 🇸🇦 [العربية](locales/ar_ar.js): [@haithamalnaeb](https://github.com/haithamalnaeb)
 - 🇰🇷 [한국어](locales/ko_kr.js): [@jooy2](https://github.com/jooy2)
 - 🇩🇪 [german](locales/de_de.js): [@Hope-IT-Works](https://github.com/Hope-IT-Works)
 - 🇮🇩 [Bahasa Indonesia](locales/id_id.js): [@hazekezia](https://github.com/hazekezia)
