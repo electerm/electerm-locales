@@ -41,6 +41,7 @@ const lang = {
     keyword2FA: '2FA キーワード',
     editWith: 'で編集',
     autoReconnectTerminal: '切断時に端末を自動再接続',
+    auto: '自動',
     autoOpen: '自動で開く',
     dragDropBehavior: 'ターミナルへのファイルドラッグ＆ドロップの動作',
     ask: '確認',

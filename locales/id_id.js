@@ -41,6 +41,7 @@ const lang = {
     keyword2FA: 'Kata kunci 2FA',
     editWith: 'edit dengan',
     autoReconnectTerminal: 'sambungkan ulang terminal secara otomatis saat terputus',
+    auto: 'Otomatis',
     autoOpen: 'buka otomatis',
     dragDropBehavior: 'perilaku seret/lepas file ke terminal',
     ask: 'tanya',

@@ -41,6 +41,7 @@ const lang = {
     keyword2FA: 'Palavras-chave de 2FA',
     editWith: 'editar com',
     autoReconnectTerminal: 'reconectar automaticamente o terminal ao desconectar',
+    auto: 'Automático',
     autoOpen: 'abrir automaticamente',
     dragDropBehavior: 'comportamento de arrastar/soltar arquivo no terminal',
     ask: 'perguntar',

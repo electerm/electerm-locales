@@ -41,6 +41,7 @@ const lang = {
     keyword2FA: '2FA keywords',
     editWith: 'edit with',
     autoReconnectTerminal: 'auto reconnect terminal on disconnect',
+    auto: 'Auto',
     autoOpen: 'auto open',
     dragDropBehavior: 'When a file is dropped onto the terminal',
     ask: 'ask',

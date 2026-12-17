@@ -41,6 +41,7 @@ const lang = {
     keyword2FA: 'Mots-clés 2FA',
     editWith: 'éditer avec',
     autoReconnectTerminal: 'reconnexion automatique du terminal en cas de déconnexion',
+    auto: 'Auto',
     autoOpen: 'ouvrir automatiquement',
     dragDropBehavior: 'comportement de glisser-déposer de fichier dans le terminal',
     ask: 'demander',

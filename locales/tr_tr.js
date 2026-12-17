@@ -41,6 +41,7 @@ const lang = {
     keyword2FA: '2FA anahtar kelimeleri',
     editWith: 'ile düzenle',
     autoReconnectTerminal: 'bağlantı kesildiğinde terminali otomatik yeniden bağla',
+    auto: 'Otomatik',
     autoOpen: 'otomatik aç',
     dragDropBehavior: 'terminale dosya sürükleme/bırakma davranışı',
     ask: 'sor',
