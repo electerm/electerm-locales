@@ -41,6 +41,7 @@ const lang = {
     keyword2FA: '2FA-kulcsszavak',
     editWith: 'szerkesztés ezzel',
     autoReconnectTerminal: 'terminál automatikus újracsatlakoztatása kapcsolatbontáskor',
+    auto: 'Automatikus',
     autoOpen: 'automatikus megnyitás',
     dragDropBehavior: 'terminálra húzott fájl művelete',
     ask: 'rákérdezés',

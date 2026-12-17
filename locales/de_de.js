@@ -40,6 +40,7 @@ const lang = {
     keyword2FA: '2FA-Schlüsselwörter',
     editWith: 'bearbeiten mit',
     autoReconnectTerminal: 'Terminal bei Verbindungsabbruch automatisch neu verbinden',
+    auto: 'Automatisch',
     autoOpen: 'automatisch öffnen',
     dragDropBehavior: 'Verhalten beim Ziehen/Ablegen von Dateien in das Terminal',
     ask: 'fragen',

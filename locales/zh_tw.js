@@ -41,6 +41,7 @@ const lang = {
     keyword2FA: '雙因素驗證關鍵字',
     editWith: '使用...編輯',
     autoReconnectTerminal: '斷開連線時自動重新連接終端機',
+    auto: '自動',
     autoOpen: '自動開啟',
     dragDropBehavior: '拖放檔案到終端的行為',
     ask: '詢問',

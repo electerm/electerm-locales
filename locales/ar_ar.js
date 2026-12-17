@@ -41,6 +41,7 @@ const lang = {
     keyword2FA: 'كلمات التحقق الثنائي',
     editWith: 'تعديل باستخدام',
     autoReconnectTerminal: 'إعادة توصيل المحطة تلقائيًا عند انقطاع الاتصال',
+    auto: 'تلقائي',
     autoOpen: 'فتح تلقائي',
     dragDropBehavior: 'سلوك السحب والإفلات للملف إلى الطرفية',
     ask: 'اسأل',
