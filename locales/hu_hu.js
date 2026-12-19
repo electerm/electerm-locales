@@ -53,7 +53,6 @@ const lang = {
     leftSideBarIcons: 'bal oldali oldalsáv ikonok',
     disableShortcutBar: 'parancsikon-sáv letiltása érintőképernyős eszközökhöz',
     tabDoubleClickAction: 'Művelet a lapfülre való dupla kattintáskor',
-    disabled: 'Letiltva',
     doubleClickToOpenBookmark: 'könyvjelző megnyitása dupla kattintással',
     onlyShowTitleInTab: 'csak a cím megjelenítése a lapon',
     autoCompress: 'Automatikus tömörítés',

@@ -53,7 +53,6 @@ const lang = {
     leftSideBarIcons: '左側邊欄圖示',
     disableShortcutBar: '停用觸控裝置的快捷列',
     tabDoubleClickAction: '按兩下分頁時的動作',
-    disabled: '停用',
     doubleClickToOpenBookmark: '雙擊開啟書籤',
     onlyShowTitleInTab: '分頁只顯示標題',
     autoCompress: '自動壓縮',

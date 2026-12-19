@@ -53,7 +53,6 @@ const lang = {
     leftSideBarIcons: 'left sidebar icons',
     disableShortcutBar: 'disable shortcut bar for touch device',
     tabDoubleClickAction: 'Double-click tab action',
-    disabled: 'Disabled',
     doubleClickToOpenBookmark: 'open bookmark on double click',
     onlyShowTitleInTab: 'only show title in tab',
     autoCompress: 'Auto compress',

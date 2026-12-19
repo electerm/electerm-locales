@@ -53,7 +53,6 @@ const lang = {
     leftSideBarIcons: 'ikon bilah sisi kiri',
     disableShortcutBar: 'nonaktifkan bilah pintasan untuk perangkat sentuh',
     tabDoubleClickAction: 'Tindakan saat tab diklik dua kali',
-    disabled: 'Dinonaktifkan',
     doubleClickToOpenBookmark: 'buka bookmark dengan klik ganda',
     onlyShowTitleInTab: 'hanya tampilkan judul di tab',
     autoCompress: 'Kompres otomatis',

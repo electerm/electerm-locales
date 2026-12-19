@@ -53,7 +53,6 @@ const lang = {
     leftSideBarIcons: 'ícones da barra lateral esquerda',
     disableShortcutBar: 'desativar barra de atalhos para dispositivos de toque',
     tabDoubleClickAction: 'Ação ao clicar duas vezes na aba',
-    disabled: 'Desativado',
     doubleClickToOpenBookmark: 'abrir favorito com clique duplo',
     onlyShowTitleInTab: 'mostrar apenas o título na aba',
     autoCompress: 'Compressão automática',
