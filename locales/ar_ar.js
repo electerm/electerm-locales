@@ -52,6 +52,7 @@ const lang = {
     switchTabOnHover: 'تبديل علامة التبويب عند التمرير',
     leftSideBarIcons: 'أيقونات الشريط الجانبي الأيسر',
     disableShortcutBar: 'تعطيل شريط الاختصارات للأجهزة التي تعمل باللمس',
+    tabDoubleClickAction: 'إجراء النقر المزدوج على علامة التبويب',
     doubleClickToOpenBookmark: 'فتح الإشارة المرجعية بالنقر المزدوج',
     onlyShowTitleInTab: 'إظهار العنوان فقط في علامة التبويب',
     autoCompress: 'ضغط تلقائي',

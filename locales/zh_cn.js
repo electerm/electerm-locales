@@ -52,6 +52,7 @@ const lang = {
     switchTabOnHover: '悬停切换标签',
     leftSideBarIcons: '左侧边栏图标',
     disableShortcutBar: '禁用触摸设备的快捷栏',
+    tabDoubleClickAction: '双击标签时的操作',
     doubleClickToOpenBookmark: '双击打开书签',
     onlyShowTitleInTab: '标签页只显示标题',
     autoCompress: '自动压缩',

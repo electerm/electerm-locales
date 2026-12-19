@@ -52,6 +52,7 @@ const lang = {
     switchTabOnHover: 'switch tab on hover',
     leftSideBarIcons: 'left sidebar icons',
     disableShortcutBar: 'disable shortcut bar for touch device',
+    tabDoubleClickAction: 'Double-click tab action',
     doubleClickToOpenBookmark: 'open bookmark on double click',
     onlyShowTitleInTab: 'only show title in tab',
     autoCompress: 'Auto compress',

@@ -52,6 +52,7 @@ const lang = {
     switchTabOnHover: 'changer d\'onglet au survol',
     leftSideBarIcons: 'icônes de la barre latérale gauche',
     disableShortcutBar: 'désactiver la barre de raccourcis pour appareils tactiles',
+    tabDoubleClickAction: 'Action au double-clic sur un onglet',
     doubleClickToOpenBookmark: 'ouvrir le signet par double-clic',
     onlyShowTitleInTab: 'afficher uniquement le titre dans l\'onglet',
     autoCompress: 'Compression automatique',
