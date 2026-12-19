@@ -302,6 +302,7 @@ const lang = {
     addTimeStampToTermLog: '在終端機日誌中加入時間戳記',
     terminalBackSpaceMode: '終端機Backspace序列',
     showHiddenFilesOnSftpStart: 'SFTP啟動時顯示隱藏檔案',
+    moveLocalFilesToTrash: '刪除本機檔案時移到垃圾桶',
     hideIP: '隱藏 IP 位址',
     disableConnectionHistory: '停用連線歷史',
     terminalLogPath: '終端機日誌路徑',

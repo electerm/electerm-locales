@@ -303,6 +303,7 @@ const lang = {
     addTimeStampToTermLog: 'Agregue la marca de tiempo al registro terminal',
     terminalBackSpaceMode: 'secuencia terminal de retroceso',
     showHiddenFilesOnSftpStart: 'Mostrar archivos ocultos al abrir SFTP',
+    moveLocalFilesToTrash: 'Mover los archivos locales eliminados a la papelera',
     hideIP: 'Ocultar dirección IP',
     disableConnectionHistory: 'deshabilitar historial de conexiones',
     terminalLogPath: 'ruta del registro del terminal',

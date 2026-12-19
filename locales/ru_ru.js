@@ -302,6 +302,7 @@ const lang = {
     addTimeStampToTermLog: 'Добавить временную метку в журнал терминала',
     terminalBackSpaceMode: 'терминальная последовательность обратного пространства',
     showHiddenFilesOnSftpStart: 'Показывать скрытые файлы при открытии SFTP',
+    moveLocalFilesToTrash: 'Перемещать удаляемые локальные файлы в корзину',
     hideIP: 'Скрыть IP-адрес',
     disableConnectionHistory: 'отключить историю подключений',
     terminalLogPath: 'путь журнала терминала',

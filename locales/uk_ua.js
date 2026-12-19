@@ -301,6 +301,7 @@ const lang = {
     addTimeStampToTermLog: 'додати часові мітки до журналу терміналу',
     terminalBackSpaceMode: 'послідовність клавіші Backspace у терміналі',
     showHiddenFilesOnSftpStart: 'Показувати приховані файли під час відкриття SFTP',
+    moveLocalFilesToTrash: 'Переміщувати видалені локальні файли до смітника',
     hideIP: 'приховати IP-адресу',
     disableConnectionHistory: 'вимкнути історію з\'єднань',
     terminalLogPath: 'шлях до журналу терміналу',

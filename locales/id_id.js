@@ -301,6 +301,7 @@ const lang = {
     addTimeStampToTermLog: 'tambah timestamp ke log terminal',
     terminalBackSpaceMode: 'mode backspace terminal',
     showHiddenFilesOnSftpStart: 'tampilkan file tersembunyi saat sftp dimulai',
+    moveLocalFilesToTrash: 'Pindahkan file lokal yang dihapus ke Sampah',
     hideIP: 'sembunyikan IP',
     disableConnectionHistory: 'nonaktifkan riwayat koneksi',
     terminalLogPath: 'jalur log terminal',

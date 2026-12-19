@@ -302,6 +302,7 @@ const lang = {
     addTimeStampToTermLog: 'أضف الطابع الزمني إلى سجل الطرفية',
     terminalBackSpaceMode: 'تسلسل مساحة الخلفية الطرفية',
     showHiddenFilesOnSftpStart: 'إظهار الملفات المخفية عند فتح SFTP',
+    moveLocalFilesToTrash: 'نقل الملفات المحلية المحذوفة إلى سلة المهملات',
     hideIP: 'إخفاء عنوان IP',
     disableConnectionHistory: 'تعطيل سجل الاتصال',
     terminalLogPath: 'مسار سجل الطرفية',

@@ -289,6 +289,7 @@ const lang = {
     addTimeStampToTermLog: 'Zeitstempel zum Terminal-Protokoll hinzufügen',
     terminalBackSpaceMode: 'Terminal-Backspace-Sequenz',
     showHiddenFilesOnSftpStart: 'Versteckte Dateien beim SFTP-Start anzeigen',
+    moveLocalFilesToTrash: 'Gelöschte lokale Dateien in den Papierkorb verschieben',
     hideIP: 'IP-Adresse verbergen',
     disableConnectionHistory: 'Verbindungsverlauf deaktivieren',
     terminalLogPath: 'Terminal-Protokollpfad',

@@ -302,6 +302,7 @@ const lang = {
     addTimeStampToTermLog: 'Ajouter l\'horodatage au journal terminal',
     terminalBackSpaceMode: 'séquence de retour arrière du terminal',
     showHiddenFilesOnSftpStart: 'Afficher les fichiers cachés à l’ouverture de SFTP',
+    moveLocalFilesToTrash: 'Placer les fichiers locaux supprimés dans la corbeille',
     hideIP: 'Masquer l\'adresse IP',
     disableConnectionHistory: 'désactiver l’historique des connexions',
     terminalLogPath: 'chemin du journal du terminal',

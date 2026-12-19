@@ -301,6 +301,7 @@ const lang = {
     addTimeStampToTermLog: 'add timestamp to terminal log',
     terminalBackSpaceMode: 'terminal backspace sequence',
     showHiddenFilesOnSftpStart: 'Show hidden files when opening SFTP',
+    moveLocalFilesToTrash: 'Move deleted local files to Trash',
     hideIP: 'hide IP',
     disableConnectionHistory: 'disable connection history',
     terminalLogPath: 'terminal log path',

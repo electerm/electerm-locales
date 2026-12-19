@@ -301,6 +301,7 @@ const lang = {
     addTimeStampToTermLog: 'időbélyeg hozzáadása a terminálnaplóhoz',
     terminalBackSpaceMode: 'terminál Backspace-szekvenciája',
     showHiddenFilesOnSftpStart: 'rejtett fájlok megjelenítése az SFTP indításakor',
+    moveLocalFilesToTrash: 'Törölt helyi fájlok áthelyezése a Kukába',
     hideIP: 'IP-cím elrejtése',
     disableConnectionHistory: 'kapcsolati előzmények kikapcsolása',
     terminalLogPath: 'terminálnapló elérési útja',

@@ -302,6 +302,7 @@ const lang = {
     addTimeStampToTermLog: 'Terminal günlüğüne zaman damgası ekleyin',
     terminalBackSpaceMode: 'Terminal Backspace Sırası',
     showHiddenFilesOnSftpStart: 'SFTP açıldığında gizli dosyaları göster',
+    moveLocalFilesToTrash: 'Silinen yerel dosyaları Çöp Kutusu’na taşı',
     hideIP: 'IP adresini gizle',
     disableConnectionHistory: 'bağlantı geçmişini devre dışı bırak',
     terminalLogPath: 'terminal günlük yolu',

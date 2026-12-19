@@ -302,6 +302,7 @@ const lang = {
     addTimeStampToTermLog: '端末ログにタイムスタンプを追加します',
     terminalBackSpaceMode: 'ターミナルバックスペースシーケンス',
     showHiddenFilesOnSftpStart: 'SFTPの開始に非表示ファイルを表示します',
+    moveLocalFilesToTrash: 'ローカルファイルを削除するときにゴミ箱に移動する',
     hideIP: 'IPアドレスを隠す',
     disableConnectionHistory: '接続履歴を無効にする',
     terminalLogPath: 'ターミナルログパス',

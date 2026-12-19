@@ -302,6 +302,7 @@ const lang = {
     addTimeStampToTermLog: '将时间戳添加到终端日志',
     terminalBackSpaceMode: '终端backspace序列',
     showHiddenFilesOnSftpStart: '在SFTP开始显示隐藏的文件',
+    moveLocalFilesToTrash: '删除本地文件时移到废纸篓',
     hideIP: '隐藏 IP 地址',
     disableConnectionHistory: '禁用连接历史',
     terminalLogPath: '终端日志路径',
