@@ -52,6 +52,8 @@ const lang = {
     switchTabOnHover: 'переключать вкладку при наведении',
     leftSideBarIcons: 'значки левой боковой панели',
     disableShortcutBar: 'отключить панель ярлыков для сенсорных устройств',
+    tabDoubleClickAction: 'Действие при двойном щелчке по вкладке',
+    doNothing: 'Ничего не делать',
     doubleClickToOpenBookmark: 'открывать закладку двойным щелчком',
     onlyShowTitleInTab: 'показывать только заголовок во вкладке',
     autoCompress: 'Автоматическое сжатие',

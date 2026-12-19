@@ -52,6 +52,8 @@ const lang = {
     switchTabOnHover: 'перемикатись на вкладку під час наведення',
     leftSideBarIcons: 'піктограми лівої бічної панелі',
     disableShortcutBar: 'вимкнути панель швидких дій для сенсорних пристроїв',
+    tabDoubleClickAction: 'Дія при подвійному клацанні на вкладці',
+    doNothing: 'Нічого не робити',
     doubleClickToOpenBookmark: 'відкривати закладку подвійним натисканням',
     onlyShowTitleInTab: 'показувати лише заголовок у вкладці',
     autoCompress: 'Автоматичне стискання',

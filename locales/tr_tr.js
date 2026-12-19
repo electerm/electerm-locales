@@ -52,6 +52,8 @@ const lang = {
     switchTabOnHover: 'üzerine gelince sekmeyi değiştir',
     leftSideBarIcons: 'sol kenar çubuğu simgeleri',
     disableShortcutBar: 'dokunmatik cihazlar için kısayol çubuğunu devre dışı bırak',
+    tabDoubleClickAction: 'Sekmeye çift tıklandığında yapılacak işlem',
+    doNothing: 'Hiçbir şey yapma',
     doubleClickToOpenBookmark: 'yer imini çift tıklamayla aç',
     onlyShowTitleInTab: 'sekmede yalnızca başlığı göster',
     autoCompress: 'Otomatik sıkıştır',

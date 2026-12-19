@@ -52,6 +52,8 @@ const lang = {
     switchTabOnHover: 'trocar aba ao passar o mouse',
     leftSideBarIcons: 'ícones da barra lateral esquerda',
     disableShortcutBar: 'desativar barra de atalhos para dispositivos de toque',
+    tabDoubleClickAction: 'Ação ao clicar duas vezes na aba',
+    doNothing: 'Não fazer nada',
     doubleClickToOpenBookmark: 'abrir favorito com clique duplo',
     onlyShowTitleInTab: 'mostrar apenas o título na aba',
     autoCompress: 'Compressão automática',
