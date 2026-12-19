@@ -53,7 +53,7 @@ const lang = {
     leftSideBarIcons: '左サイドバーのアイコン',
     disableShortcutBar: 'タッチデバイス用のショートカットバーを無効にする',
     tabDoubleClickAction: 'タブをダブルクリックしたときの動作',
-    doNothing: '何もしない',
+    disabled: '無効',
     doubleClickToOpenBookmark: 'ダブルクリックでブックマークを開く',
     onlyShowTitleInTab: 'タブにはタイトルのみを表示',
     autoCompress: '自動圧縮',

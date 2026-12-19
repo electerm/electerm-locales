@@ -53,7 +53,7 @@ const lang = {
     leftSideBarIcons: 'ikony lewego paska bocznego',
     disableShortcutBar: 'wyłącz pasek skrótów dla urządzeń dotykowych',
     tabDoubleClickAction: 'Działanie po dwukrotnym kliknięciu karty',
-    doNothing: 'Nic nie rób',
+    disabled: 'Wyłączone',
     doubleClickToOpenBookmark: 'otwieraj zakładkę podwójnym kliknięciem',
     onlyShowTitleInTab: 'pokazuj tylko tytuł w karcie',
     autoCompress: 'Automatyczna kompresja',

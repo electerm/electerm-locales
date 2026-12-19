@@ -53,7 +53,7 @@ const lang = {
     leftSideBarIcons: 'sol kenar çubuğu simgeleri',
     disableShortcutBar: 'dokunmatik cihazlar için kısayol çubuğunu devre dışı bırak',
     tabDoubleClickAction: 'Sekmeye çift tıklandığında yapılacak işlem',
-    doNothing: 'Hiçbir şey yapma',
+    disabled: 'Devre dışı',
     doubleClickToOpenBookmark: 'yer imini çift tıklamayla aç',
     onlyShowTitleInTab: 'sekmede yalnızca başlığı göster',
     autoCompress: 'Otomatik sıkıştır',

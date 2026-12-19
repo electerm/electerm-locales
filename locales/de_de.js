@@ -52,7 +52,7 @@ const lang = {
     leftSideBarIcons: 'Symbole der linken Seitenleiste',
     disableShortcutBar: 'Verknüpfungsleiste für Touch-Geräte deaktivieren',
     tabDoubleClickAction: 'Aktion bei Doppelklick auf einen Tab',
-    doNothing: 'Nichts tun',
+    disabled: 'Deaktiviert',
     doubleClickToOpenBookmark: 'Lesezeichen per Doppelklick öffnen',
     onlyShowTitleInTab: 'im Tab nur den Titel anzeigen',
     autoCompress: 'Automatisch komprimieren',

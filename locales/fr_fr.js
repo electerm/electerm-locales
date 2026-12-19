@@ -53,7 +53,7 @@ const lang = {
     leftSideBarIcons: 'icônes de la barre latérale gauche',
     disableShortcutBar: 'désactiver la barre de raccourcis pour appareils tactiles',
     tabDoubleClickAction: 'Action au double-clic sur un onglet',
-    doNothing: 'Ne rien faire',
+    disabled: 'Désactivé',
     doubleClickToOpenBookmark: 'ouvrir le signet par double-clic',
     onlyShowTitleInTab: 'afficher uniquement le titre dans l\'onglet',
     autoCompress: 'Compression automatique',

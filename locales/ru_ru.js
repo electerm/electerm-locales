@@ -53,7 +53,7 @@ const lang = {
     leftSideBarIcons: 'значки левой боковой панели',
     disableShortcutBar: 'отключить панель ярлыков для сенсорных устройств',
     tabDoubleClickAction: 'Действие при двойном щелчке по вкладке',
-    doNothing: 'Ничего не делать',
+    disabled: 'Отключено',
     doubleClickToOpenBookmark: 'открывать закладку двойным щелчком',
     onlyShowTitleInTab: 'показывать только заголовок во вкладке',
     autoCompress: 'Автоматическое сжатие',

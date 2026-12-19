@@ -53,7 +53,7 @@ const lang = {
     leftSideBarIcons: 'піктограми лівої бічної панелі',
     disableShortcutBar: 'вимкнути панель швидких дій для сенсорних пристроїв',
     tabDoubleClickAction: 'Дія при подвійному клацанні на вкладці',
-    doNothing: 'Нічого не робити',
+    disabled: 'Вимкнено',
     doubleClickToOpenBookmark: 'відкривати закладку подвійним натисканням',
     onlyShowTitleInTab: 'показувати лише заголовок у вкладці',
     autoCompress: 'Автоматичне стискання',
