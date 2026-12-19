@@ -371,8 +371,6 @@ const lang = {
     files: 'Fichiers',
     delTip: 'Les éléments suivants seront supprimés :',
     delTip1: 'ainsi que tout leur contenu',
-    moveToTrash: 'Placer dans la corbeille',
-    deletePermanently: 'Supprimer définitivement',
     goParent: 'Aller au dossier parent',
     hide: 'Masquer',
     show: 'Afficher',

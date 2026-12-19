@@ -370,8 +370,6 @@ const lang = {
     files: 'fájlok',
     delTip: 'Biztosan törlöd ezeket?',
     delTip1: 'A bennük található összes fájl és mappa is törlődik.',
-    moveToTrash: 'Áthelyezés a Kukába',
-    deletePermanently: 'Végleges törlés',
     goParent: 'ugrás a szülőmappába',
     hide: 'elrejtés',
     show: 'megjelenítés',

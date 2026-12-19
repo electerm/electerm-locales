@@ -371,8 +371,6 @@ const lang = {
     files: '文件',
     delTip: '确定么？将会删除这些',
     delTip1: '以及其中的文件/文件夹',
-    moveToTrash: '移到废纸篓',
-    deletePermanently: '永久删除',
     goParent: '前往上级文件夹',
     hide: '隐藏',
     show: '显示',

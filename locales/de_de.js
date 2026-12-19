@@ -357,8 +357,6 @@ const lang = {
     files: 'Dateien',
     delTip: 'Sind Sie sicher? Diese werden gelöscht',
     delTip1: 'und alle Dateien und Ordner in ihnen',
-    moveToTrash: 'In den Papierkorb verschieben',
-    deletePermanently: 'Endgültig löschen',
     goParent: 'Zu übergeordnetem Ordner',
     hide: 'Verstecken',
     show: 'Anzeigen',

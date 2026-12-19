@@ -371,8 +371,6 @@ const lang = {
     files: 'arquivos',
     delTip: 'Os seguintes itens serão excluídos:',
     delTip1: 'junto com todo o seu conteúdo',
-    moveToTrash: 'Mover para a Lixeira',
-    deletePermanently: 'Excluir permanentemente',
     goParent: 'Ir para a pasta superior',
     hide: 'ocultar',
     show: 'mostrar',

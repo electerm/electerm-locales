@@ -371,8 +371,6 @@ const lang = {
     files: 'dosyalar',
     delTip: 'emin misiniz? belirtilenler silinecektir',
     delTip1: 'aynı zamanda içerdikleri tüm dosya ve dizinler de silinecektir',
-    moveToTrash: 'Çöp Kutusu’na taşı',
-    deletePermanently: 'Kalıcı olarak sil',
     goParent: 'üst dizine git',
     hide: 'gizle',
     show: 'göster',

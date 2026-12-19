@@ -372,8 +372,6 @@ const lang = {
     files: 'archivos',
     delTip: 'Se eliminarán los siguientes elementos:',
     delTip1: 'junto con todo su contenido',
-    moveToTrash: 'Mover a la papelera',
-    deletePermanently: 'Eliminar permanentemente',
     goParent: 'Ir a la carpeta superior',
     hide: 'esconder',
     show: 'mostrar',

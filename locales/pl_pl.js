@@ -370,8 +370,6 @@ const lang = {
     files: 'Pliki',
     delTip: 'Czy jesteś pewien? To usunie',
     delTip1: 'I wszystkie pliki/katalogi w nich',
-    moveToTrash: 'Przenieś do kosza',
-    deletePermanently: 'Usuń trwale',
     goParent: 'Przejdź do folderu nadrzędnego',
     hide: 'Ukryj',
     show: 'Pokaż',

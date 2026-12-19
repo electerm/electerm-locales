@@ -371,8 +371,6 @@ const lang = {
     files: '파일',
     delTip: '확실합니까? 이 항목을 삭제합니다.',
     delTip1: '그리고 모든 파일/폴더도 포함됩니다.',
-    moveToTrash: '휴지통으로 이동',
-    deletePermanently: '영구 삭제',
     goParent: '상위 폴더로 이동',
     hide: '숨기기',
     show: '보기',

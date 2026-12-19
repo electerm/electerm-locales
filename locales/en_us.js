@@ -370,8 +370,6 @@ const lang = {
     files: 'files',
     delTip: 'Delete the following items:',
     delTip1: 'including all files and folders inside them',
-    moveToTrash: 'Move to Trash',
-    deletePermanently: 'Delete permanently',
     goParent: 'Go to parent folder',
     hide: 'hide',
     show: 'show',

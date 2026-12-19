@@ -370,8 +370,6 @@ const lang = {
     files: 'file',
     delTip: 'apakah Anda yakin? ini akan menghapus yang berikut',
     delTip1: 'dan semua file/direktori di dalamnya',
-    moveToTrash: 'Pindahkan ke Sampah',
-    deletePermanently: 'Hapus permanen',
     goParent: 'pergi ke folder induk',
     hide: 'sembunyikan',
     show: 'tampilkan',

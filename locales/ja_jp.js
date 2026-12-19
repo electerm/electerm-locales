@@ -371,8 +371,6 @@ const lang = {
     files: 'ファイル',
     delTip: '次の項目を削除します：',
     delTip1: '（フォルダー内のすべてのファイルとサブフォルダーを含む）',
-    moveToTrash: 'ゴミ箱に入れる',
-    deletePermanently: '完全に削除',
     goParent: '親フォルダーに移動します',
     hide: '非表示',
     show: '表示',
