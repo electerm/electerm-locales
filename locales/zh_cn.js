@@ -167,6 +167,8 @@ const lang = {
     notFoundContent: '还没有内容',
     newSsh: '新建ssh',
     newTerminal: '新连接',
+    localTerminalUnavailable: '本地终端不可用',
+    downloadCompatibleClient: '请下载适用的客户端',
     dependencies: '依赖组件',
     env: '环境变量',
     os: '操作系统',

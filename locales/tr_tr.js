@@ -167,6 +167,8 @@ const lang = {
     notFoundContent: 'içerik yok',
     newSsh: 'yeni ssh',
     newTerminal: 'yeni terminal',
+    localTerminalUnavailable: 'Yerel terminal kullanılamıyor',
+    downloadCompatibleClient: 'Lütfen sisteminize uygun istemciyi indirin',
     dependencies: 'bağımlılıklar',
     env: 'ortam',
     os: 'işletim sistemi',

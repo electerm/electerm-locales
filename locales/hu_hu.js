@@ -167,6 +167,8 @@ const lang = {
     notFoundContent: 'nincs elem',
     newSsh: 'új SSH-kapcsolat',
     newTerminal: 'új terminál',
+    localTerminalUnavailable: 'A helyi terminál nem érhető el',
+    downloadCompatibleClient: 'Töltse le a rendszerének megfelelő klienst',
     dependencies: 'függőségek',
     env: 'környezet',
     os: 'operációs rendszer',

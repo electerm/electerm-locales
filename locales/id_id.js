@@ -167,6 +167,8 @@ const lang = {
     notFoundContent: 'tidak ada item',
     newSsh: 'ssh baru',
     newTerminal: 'terminal baru',
+    localTerminalUnavailable: 'Terminal lokal tidak tersedia',
+    downloadCompatibleClient: 'Silakan unduh klien yang sesuai untuk sistem Anda',
     dependencies: 'ketergantungan',
     env: 'Lingkungan',
     os: 'Sistem operasi',

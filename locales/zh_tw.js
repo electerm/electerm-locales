@@ -167,6 +167,8 @@ const lang = {
     notFoundContent: '沒有內容',
     newSsh: '建立新的 SSH 連線',
     newTerminal: '新的 Terminal 分頁',
+    localTerminalUnavailable: '本機終端機無法使用',
+    downloadCompatibleClient: '請下載適用的用戶端',
     dependencies: '相依模組',
     env: '環境變數',
     os: '作業系統',

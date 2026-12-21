@@ -167,6 +167,8 @@ const lang = {
     notFoundContent: 'Порожньо',
     newSsh: 'Нове SSH-з\'єднання',
     newTerminal: 'новий термінал',
+    localTerminalUnavailable: 'Локальний термінал недоступний',
+    downloadCompatibleClient: 'Завантажте клієнт для вашої системи',
     dependencies: 'залежності',
     env: 'Середовище',
     os: 'Операційна система',
