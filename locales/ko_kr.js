@@ -167,6 +167,8 @@ const lang = {
     notFoundContent: '항목 없음',
     newSsh: '새 SSH',
     newTerminal: '새 터미널',
+    localTerminalUnavailable: '로컬 터미널을 사용할 수 없습니다',
+    downloadCompatibleClient: '시스템에 맞는 클라이언트를 다운로드하세요',
     dependencies: '종속성',
     env: '환경',
     os: '운영체제',

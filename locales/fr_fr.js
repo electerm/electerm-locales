@@ -167,6 +167,8 @@ const lang = {
     notFoundContent: 'Aucun élément',
     newSsh: 'Nouvelle connexion ssh',
     newTerminal: 'Nouveau terminal',
+    localTerminalUnavailable: 'Terminal local indisponible',
+    downloadCompatibleClient: 'Veuillez télécharger le client adapté à votre système',
     dependencies: 'Dépendances',
     env: 'Environnement',
     os: 'Système',

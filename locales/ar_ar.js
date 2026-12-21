@@ -167,6 +167,8 @@ const lang = {
     notFoundContent: 'لا يوجد محتوى',
     newSsh: 'اتصال SSH جديد',
     newTerminal: 'طرفية جديدة',
+    localTerminalUnavailable: 'الطرفية المحلية غير متاحة',
+    downloadCompatibleClient: 'يرجى تنزيل برنامج العميل المناسب لنظامك',
     dependencies: 'التبعيات',
     env: 'بيئة',
     os: 'نظام التشغيل',

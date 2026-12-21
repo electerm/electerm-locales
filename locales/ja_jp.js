@@ -167,6 +167,8 @@ const lang = {
     notFoundContent: 'アイテムなし',
     newSsh: '新規SSH',
     newTerminal: '新規ターミナル',
+    localTerminalUnavailable: 'ローカルターミナルを利用できません',
+    downloadCompatibleClient: 'お使いのシステムに対応したクライアントをダウンロードしてください',
     dependencies: '依存',
     env: '環境変数',
     os: 'システム',
