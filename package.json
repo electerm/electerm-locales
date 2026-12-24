@@ -50,7 +50,7 @@
   "overrides": {
     "ajv": "^6.15.0",
     "brace-expansion": "^1.1.22",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "flatted": "^3.4.4",
     "js-yaml": "^4.3.2",
     "minimatch": "^3.1.5",
