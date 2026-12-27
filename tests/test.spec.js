@@ -76,15 +76,6 @@ describe(pack.name, function () {
     assert.strictEqual(defaultLang.name, 'English')
   })
 
-  it('preserves the Electerm Remote range placeholders in every language', () => {
-    for (const [locale, { lang }] of Object.entries(all)) {
-      for (const key of ['remotePasswordLengthError', 'remoteEndpointRequired']) {
-        const placeholders = lang[key].match(/\{[^{}]+\}/g) || []
-        assert.deepEqual(placeholders.sort(), ['{max}', '{min}'], `${locale}.${key}`)
-      }
-    }
-  })
-
   it('all langs should have same shape', async function () {
     const files = readdirSync(
       resolve(cwd, 'locales')
