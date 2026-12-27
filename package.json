@@ -1,6 +1,6 @@
 {
   "name": "@electerm/electerm-locales",
-  "version": "2.5.17",
+  "version": "2.6.0",
   "description": "electerm multi-language support pack",
   "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.mjs",
@@ -9,6 +9,7 @@
       "import": "./dist/esm/index.mjs",
       "require": "./dist/cjs/index.js"
     },
+    "./locale-index.json": "./dist/locale-index.json",
     "./esm/*": "./dist/esm/*.mjs",
     "./cjs/*": "./dist/cjs/*.js"
   },

@@ -61,25 +61,26 @@ async function run () {
   mkdir(cjs)
   const list = sortLocaleFiles(fs.readdirSync(p).filter(f => f.endsWith('.js')))
   const prefix = 'module.exports=exports.default='
-  const arr = []
+  const localeIndex = []
   let esmStr = ''
   let cjsExports = ''
   for (const f of list) {
-    const name = f.replace('.js', '')
+    const id = f.replace('.js', '')
     const pp = resolve(p, f)
-    arr.push(f)
     const js = await import(pathToFileURL(pp).href)
+    const { name, match } = js.default
+    localeIndex.push({ id, name, match })
     js.default.lang = flattenLangObject(js.default.lang)
     const tt = resolve(cjs, f)
     fs.writeFileSync(tt, prefix + json5.stringify(js.default))
     const tt1 = resolve(esm, f.replace('.js', '.mjs'))
-    const pref = `export const ${name} = `
+    const pref = `export const ${id} = `
     fs.writeFileSync(tt1, pref + json5.stringify(js.default) + '\nexport default ' + json5.stringify(js.default))
     esmStr += `export * from './${f.replace('.js', '.mjs')}'\n`
-    cjsExports += `module.exports.${name} = require('./${f}')\n`
+    cjsExports += `module.exports.${id} = require('./${f}')\n`
   }
-  const ap = resolve(cjs, 'list.json')
-  fs.writeFileSync(ap, JSON.stringify(arr))
+  fs.writeFileSync(resolve(cjs, 'list.json'), JSON.stringify(list))
+  fs.writeFileSync(resolve(dist, 'locale-index.json'), JSON.stringify(localeIndex))
   const ap1 = resolve(esm, 'index.mjs')
   fs.writeFileSync(ap1, esmStr)
   const cjsPackageJson = {

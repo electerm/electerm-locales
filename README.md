@@ -13,6 +13,16 @@
 
 [electerm](https://electerm.org) multi-language support pack.
 
+## Load one language
+
+`@electerm/electerm-locales/locale-index.json` lists each language's `id`, display `name` and `match` pattern in picker order. You can build a language picker without loading any dictionaries.
+
+```js
+const locales = require('@electerm/electerm-locales/locale-index.json')
+const selected = locales.find(locale => locale.id === 'fr_fr')
+const { lang } = require('@electerm/electerm-locales/cjs/' + selected.id)
+```
+
 ## Dev
 
 ```bash
@@ -29,7 +39,6 @@ npm start
 
 ```bash
 npm run test
-# test only make sure all locale file keys and orders are match.
 ```
 
 ## Contribute

@@ -13,6 +13,15 @@
 
 [electerm](https://electerm.org) 多语言支持包。
 
+## 按需加载语言
+
+`@electerm/electerm-locales/locale-index.json` 按显示顺序列出每种语言的标识 `id`、名称 `name` 和匹配规则 `match`。使用这个索引生成语言选项时，无需加载任何翻译文件。
+
+```js
+const locales = require('@electerm/electerm-locales/locale-index.json')
+const selected = locales.find(locale => locale.id === 'fr_fr')
+const { lang } = require('@electerm/electerm-locales/cjs/' + selected.id)
+```
 
 ## 开发
 
@@ -30,7 +39,6 @@ npm start
 
 ```bash
 npm run test
-# 测试只是确保所有语言文件的键和顺序匹配
 ```
 
 ## 贡献
