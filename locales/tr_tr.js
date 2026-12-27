@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: 'geçici',
+    static: 'sabit',
+    characters: 'karakter',
+    sharing: 'paylaşım',
+    listening: 'dinleme',
+    ready: 'Hazır',
+    starting: 'Başlatılıyor',
+    connecting: 'Bağlanıyor',
+    incoming: 'Gelen',
+    outgoing: 'Giden',
+    disconnect: 'Bağlantıyı kes',
+    disconnected: 'Bağlantı kesildi',
     history: 'geçmiş',
     bookmarks: 'yer imleri',
     bookmarkCategory: 'kategori',
@@ -625,6 +637,24 @@ const lang = {
     sshServer: 'SSH Sunucusu',
     mcpServer: 'MCP Sunucusu',
     fileRenamer: 'Dosya Yeniden Adlandırma'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: 'Bağlantı bekleniyor',
+    sharingDesktop: 'Masaüstü paylaşılıyor',
+    unableToStart: 'Başlatılamadı',
+    remoteListenOnStart: 'Electerm açıldığında bağlantıları dinlemeye başla',
+    remoteDisconnectViewer: 'Bu görüntüleyicinin bağlantısını kes ve dinlemeye devam et',
+    incorrectStaticPassword: 'Sabit parola yanlış.',
+    remoteLanRequired: 'Bu bilgisayarı özel IPv4 adresleri kullanan bir yerel ağa bağlayın.',
+    remoteLanUnavailable: 'Kayıtlı yerel ağ adresi kullanılamıyor. Başka bir adres seçin.',
+    remotePrivateIpRequired: 'Yerel ağdaki özel bir IPv4 adresini girin.',
+    openBookmarkInDesktop: 'Bu yer imini Electerm masaüstü uygulamasında açın.',
+    connectionEnded: 'Bağlantı sona erdi.',
+    remoteTimedOut: 'Electerm Remote bağlantısı zaman aşımına uğradı.',
+    remotePeerDisconnected: 'Diğer bilgisayar bağlantıyı kesti.',
+    remoteAuthenticationFailed: 'Kimlik doğrulama başarısız oldu. Uzak bağlantı parolasını kontrol edip tekrar deneyin.'
   },
 
   // triggers

@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: 'مؤقتة',
+    static: 'ثابتة',
+    characters: 'حرفًا',
+    sharing: 'المشاركة',
+    listening: 'الاستماع',
+    ready: 'جاهز',
+    starting: 'جارٍ البدء',
+    connecting: 'جارٍ الاتصال',
+    incoming: 'وارد',
+    outgoing: 'صادر',
+    disconnect: 'قطع الاتصال',
+    disconnected: 'تم قطع الاتصال',
     history: 'التاريخ',
     bookmarks: 'الإشارات المرجعية',
     bookmarkCategory: 'فئة',
@@ -625,6 +637,24 @@ const lang = {
     sshServer: 'خادم SSH',
     mcpServer: 'خادم MCP',
     fileRenamer: 'أداة إعادة تسمية الملفات'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: 'في انتظار اتصال',
+    sharingDesktop: 'تجري مشاركة سطح المكتب',
+    unableToStart: 'تعذّر البدء',
+    remoteListenOnStart: 'بدء الاستماع للاتصالات عند فتح Electerm',
+    remoteDisconnectViewer: 'قطع اتصال هذا المشاهد ومواصلة الاستماع للاتصالات',
+    incorrectStaticPassword: 'كلمة المرور الثابتة غير صحيحة.',
+    remoteLanRequired: 'وصّل هذا الكمبيوتر بشبكة محلية تستخدم عناوين IPv4 خاصة.',
+    remoteLanUnavailable: 'عنوان الشبكة المحلية المحفوظ غير متاح. اختر عنوانًا آخر.',
+    remotePrivateIpRequired: 'أدخل عنوان IPv4 خاصًا ضمن الشبكة المحلية.',
+    openBookmarkInDesktop: 'افتح هذه الإشارة المرجعية في تطبيق Electerm لسطح المكتب.',
+    connectionEnded: 'انتهى الاتصال.',
+    remoteTimedOut: 'انتهت مهلة الاتصال بتطبيق Electerm Remote.',
+    remotePeerDisconnected: 'قطع الكمبيوتر الآخر الاتصال.',
+    remoteAuthenticationFailed: 'فشلت المصادقة. تحقق من كلمة مرور الاتصال عن بُعد وحاول مرة أخرى.'
   },
 
   // triggers

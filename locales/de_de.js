@@ -123,6 +123,18 @@ const lang = {
   },
 
   common: {
+    temporary: 'temporär',
+    static: 'fest',
+    characters: 'Zeichen',
+    sharing: 'Freigabe',
+    listening: 'Verbindungsannahme',
+    ready: 'Bereit',
+    starting: 'Wird gestartet',
+    connecting: 'Verbindung wird hergestellt',
+    incoming: 'Eingehend',
+    outgoing: 'Ausgehend',
+    disconnect: 'Trennen',
+    disconnected: 'Getrennt',
     history: 'Verlauf',
     bookmarks: 'Lesezeichen',
     bookmarkCategory: 'Kategorie',
@@ -605,6 +617,24 @@ const lang = {
     sshServer: 'SSH-Server',
     mcpServer: 'MCP-Server',
     fileRenamer: 'Dateiumbenennung'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: 'Warten auf Verbindung',
+    sharingDesktop: 'Desktop wird freigegeben',
+    unableToStart: 'Start nicht möglich',
+    remoteListenOnStart: 'Beim Öffnen von Electerm auf eingehende Verbindungen warten',
+    remoteDisconnectViewer: 'Diesen Betrachter trennen und weiter auf Verbindungen warten',
+    incorrectStaticPassword: 'Das feste Passwort ist falsch.',
+    remoteLanRequired: 'Verbinden Sie diesen Computer mit einem lokalen Netzwerk, das private IPv4-Adressen verwendet.',
+    remoteLanUnavailable: 'Die gespeicherte LAN-Adresse ist nicht verfügbar. Wählen Sie eine andere Adresse.',
+    remotePrivateIpRequired: 'Geben Sie eine private IPv4-Adresse im LAN ein.',
+    openBookmarkInDesktop: 'Öffnen Sie dieses Lesezeichen in der Desktop-App von Electerm.',
+    connectionEnded: 'Die Verbindung wurde beendet.',
+    remoteTimedOut: 'Zeitüberschreitung bei der Verbindung mit Electerm Remote.',
+    remotePeerDisconnected: 'Der andere Computer hat die Verbindung getrennt.',
+    remoteAuthenticationFailed: 'Authentifizierung fehlgeschlagen. Prüfen Sie das Passwort für die Remoteverbindung und versuchen Sie es erneut.'
   },
 
   // triggers

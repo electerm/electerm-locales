@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: '一時',
+    static: '固定',
+    characters: '文字',
+    sharing: '共有',
+    listening: '待ち受け',
+    ready: '準備完了',
+    starting: '起動中',
+    connecting: '接続中',
+    incoming: '着信',
+    outgoing: '発信',
+    disconnect: '切断',
+    disconnected: '切断済み',
     history: '履歴',
     bookmarks: 'ブックマーク',
     bookmarkCategory: 'カテゴリ',
@@ -625,6 +637,24 @@ const lang = {
     sshServer: 'SSH サーバー',
     mcpServer: 'MCP サーバー',
     fileRenamer: 'ファイル名の一括変更'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: '接続待ち',
+    sharingDesktop: 'デスクトップを共有中',
+    unableToStart: '起動できません',
+    remoteListenOnStart: 'Electerm の起動時に接続の待ち受けを開始する',
+    remoteDisconnectViewer: 'この接続を切断して待ち受けを続ける',
+    incorrectStaticPassword: '固定パスワードが正しくありません。',
+    remoteLanRequired: 'このコンピューターをプライベート IPv4 アドレスを使用する LAN に接続してください。',
+    remoteLanUnavailable: '保存した LAN アドレスは使用できません。別のアドレスを選択してください。',
+    remotePrivateIpRequired: 'LAN 内のプライベート IPv4 アドレスを入力してください。',
+    openBookmarkInDesktop: 'このブックマークは Electerm のデスクトップアプリで開いてください。',
+    connectionEnded: '接続が終了しました。',
+    remoteTimedOut: 'Electerm Remote の接続がタイムアウトしました。',
+    remotePeerDisconnected: '相手のコンピューターが接続を切断しました。',
+    remoteAuthenticationFailed: '認証に失敗しました。リモート接続のパスワードを確認して再試行してください。'
   },
 
   // triggers

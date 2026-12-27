@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: '臨時',
+    static: '固定',
+    characters: '個字元',
+    sharing: '共享',
+    listening: '監聽',
+    ready: '就緒',
+    starting: '正在啟動',
+    connecting: '正在連線',
+    incoming: '連入',
+    outgoing: '連出',
+    disconnect: '中斷連線',
+    disconnected: '已中斷連線',
     history: '連線歷史',
     bookmarks: '書籤',
     bookmarkCategory: '書籤群組',
@@ -625,6 +637,24 @@ const lang = {
     sshServer: 'SSH 伺服器',
     mcpServer: 'MCP 伺服器',
     fileRenamer: '批次重新命名'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: '等待連線',
+    sharingDesktop: '正在共享桌面',
+    unableToStart: '無法啟動',
+    remoteListenOnStart: '啟動 Electerm 時自動監聽',
+    remoteDisconnectViewer: '中斷此控制端的連線並繼續監聽',
+    incorrectStaticPassword: '固定密碼錯誤。',
+    remoteLanRequired: '請將這台電腦連接至使用私有 IPv4 位址的區域網路。',
+    remoteLanUnavailable: '儲存的區域網路位址無法使用，請選擇其他位址。',
+    remotePrivateIpRequired: '請輸入區域網路內的私有 IPv4 位址。',
+    openBookmarkInDesktop: '請在 Electerm 桌面版中開啟此書籤。',
+    connectionEnded: '連線已結束。',
+    remoteTimedOut: 'Electerm Remote 連線逾時。',
+    remotePeerDisconnected: '對方電腦已中斷連線。',
+    remoteAuthenticationFailed: '驗證失敗，請檢查遠端連線密碼後再試一次。'
   },
 
   // triggers

@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: 'sementara',
+    static: 'tetap',
+    characters: 'karakter',
+    sharing: 'berbagi',
+    listening: 'menerima koneksi',
+    ready: 'Siap',
+    starting: 'Memulai',
+    connecting: 'Menghubungkan',
+    incoming: 'Masuk',
+    outgoing: 'Keluar',
+    disconnect: 'Putuskan koneksi',
+    disconnected: 'Koneksi terputus',
     history: 'riwayat',
     bookmarks: 'bookmark',
     bookmarkCategory: 'kategori',
@@ -624,6 +636,24 @@ const lang = {
     sshServer: 'Server SSH',
     mcpServer: 'Server MCP',
     fileRenamer: 'Pengubah Nama Berkas'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: 'Menunggu koneksi',
+    sharingDesktop: 'Sedang berbagi desktop',
+    unableToStart: 'Tidak dapat memulai',
+    remoteListenOnStart: 'Mulai menerima koneksi saat Electerm dibuka',
+    remoteDisconnectViewer: 'Putuskan koneksi penampil ini dan tetap terima koneksi baru',
+    incorrectStaticPassword: 'Kata sandi tetap salah.',
+    remoteLanRequired: 'Hubungkan komputer ini ke LAN yang menggunakan alamat IPv4 privat.',
+    remoteLanUnavailable: 'Alamat LAN yang disimpan tidak tersedia. Pilih alamat lain.',
+    remotePrivateIpRequired: 'Masukkan alamat IPv4 privat di LAN.',
+    openBookmarkInDesktop: 'Buka bookmark ini di aplikasi desktop Electerm.',
+    connectionEnded: 'Koneksi berakhir.',
+    remoteTimedOut: 'Waktu koneksi Electerm Remote habis.',
+    remotePeerDisconnected: 'Komputer lain memutuskan koneksi.',
+    remoteAuthenticationFailed: 'Autentikasi gagal. Periksa kata sandi koneksi jarak jauh dan coba lagi.'
   },
 
   // triggers

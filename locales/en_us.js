@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: 'temporary',
+    static: 'static',
+    characters: 'characters',
+    sharing: 'sharing',
+    listening: 'listening',
+    ready: 'Ready',
+    starting: 'Starting',
+    connecting: 'Connecting',
+    incoming: 'Incoming',
+    outgoing: 'Outgoing',
+    disconnect: 'Disconnect',
+    disconnected: 'Disconnected',
     history: 'history',
     bookmarks: 'bookmarks',
     bookmarkCategory: 'category',
@@ -624,6 +636,24 @@ const lang = {
     sshServer: 'SSH Server',
     mcpServer: 'MCP Server',
     fileRenamer: 'File Renamer'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: 'Waiting for connection',
+    sharingDesktop: 'Sharing desktop',
+    unableToStart: 'Unable to start',
+    remoteListenOnStart: 'Start listening when Electerm opens',
+    remoteDisconnectViewer: 'Disconnect this viewer and keep listening',
+    incorrectStaticPassword: 'Incorrect static password.',
+    remoteLanRequired: 'Connect this computer to a LAN with a private IPv4 address.',
+    remoteLanUnavailable: 'The saved LAN address is unavailable. Choose another address.',
+    remotePrivateIpRequired: 'Enter a private LAN IPv4 address.',
+    openBookmarkInDesktop: 'Open this bookmark in the Electerm desktop app.',
+    connectionEnded: 'Connection ended.',
+    remoteTimedOut: 'Electerm Remote timed out.',
+    remotePeerDisconnected: 'The other computer disconnected.',
+    remoteAuthenticationFailed: 'Authentication failed. Check the remote password and try again.'
   },
 
   // triggers

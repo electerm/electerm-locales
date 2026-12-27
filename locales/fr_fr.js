@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: 'temporaire',
+    static: 'fixe',
+    characters: 'caractères',
+    sharing: 'partage',
+    listening: 'écoute',
+    ready: 'Prêt',
+    starting: 'Démarrage en cours',
+    connecting: 'Connexion en cours',
+    incoming: 'Entrante',
+    outgoing: 'Sortante',
+    disconnect: 'Déconnecter',
+    disconnected: 'Déconnecté',
     history: 'Historique',
     bookmarks: 'Favoris',
     bookmarkCategory: 'Catégorie',
@@ -625,6 +637,24 @@ const lang = {
     sshServer: 'Serveur SSH',
     mcpServer: 'Serveur MCP',
     fileRenamer: 'Renommage de fichiers'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: 'En attente de connexion',
+    sharingDesktop: 'Partage du bureau en cours',
+    unableToStart: 'Démarrage impossible',
+    remoteListenOnStart: 'Démarrer l’écoute des connexions à l’ouverture d’Electerm',
+    remoteDisconnectViewer: 'Déconnecter cette visionneuse et rester à l’écoute',
+    incorrectStaticPassword: 'Le mot de passe fixe est incorrect.',
+    remoteLanRequired: 'Connectez cet ordinateur à un réseau local utilisant des adresses IPv4 privées.',
+    remoteLanUnavailable: 'L’adresse du réseau local enregistrée n’est pas disponible. Choisissez-en une autre.',
+    remotePrivateIpRequired: 'Saisissez une adresse IPv4 privée du réseau local.',
+    openBookmarkInDesktop: 'Ouvrez ce favori dans l’application de bureau Electerm.',
+    connectionEnded: 'La connexion a pris fin.',
+    remoteTimedOut: 'Le délai de connexion à Electerm Remote a expiré.',
+    remotePeerDisconnected: 'L’autre ordinateur s’est déconnecté.',
+    remoteAuthenticationFailed: 'Échec de l’authentification. Vérifiez le mot de passe de la connexion distante et réessayez.'
   },
 
   // triggers

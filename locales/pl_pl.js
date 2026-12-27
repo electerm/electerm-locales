@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: 'tymczasowe',
+    static: 'stałe',
+    characters: 'znaków',
+    sharing: 'udostępnianie',
+    listening: 'nasłuchiwanie',
+    ready: 'Gotowe',
+    starting: 'Uruchamianie',
+    connecting: 'Łączenie',
+    incoming: 'Przychodzące',
+    outgoing: 'Wychodzące',
+    disconnect: 'Rozłącz',
+    disconnected: 'Rozłączono',
     history: 'Historia',
     bookmarks: 'Zakładki',
     bookmarkCategory: 'Kategoria',
@@ -624,6 +636,24 @@ const lang = {
     sshServer: 'Serwer SSH',
     mcpServer: 'Serwer MCP',
     fileRenamer: 'Zmiana nazw plików'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: 'Oczekiwanie na połączenie',
+    sharingDesktop: 'Udostępnianie pulpitu',
+    unableToStart: 'Nie można uruchomić',
+    remoteListenOnStart: 'Rozpocznij nasłuchiwanie po uruchomieniu aplikacji Electerm',
+    remoteDisconnectViewer: 'Rozłącz tego klienta i kontynuuj nasłuchiwanie',
+    incorrectStaticPassword: 'Nieprawidłowe hasło stałe.',
+    remoteLanRequired: 'Podłącz ten komputer do sieci lokalnej korzystającej z prywatnych adresów IPv4.',
+    remoteLanUnavailable: 'Zapisany adres w sieci lokalnej jest niedostępny. Wybierz inny adres.',
+    remotePrivateIpRequired: 'Wprowadź prywatny adres IPv4 w sieci lokalnej.',
+    openBookmarkInDesktop: 'Otwórz tę zakładkę w aplikacji komputerowej Electerm.',
+    connectionEnded: 'Połączenie zostało zakończone.',
+    remoteTimedOut: 'Upłynął limit czasu połączenia z Electerm Remote.',
+    remotePeerDisconnected: 'Drugi komputer zakończył połączenie.',
+    remoteAuthenticationFailed: 'Uwierzytelnianie nie powiodło się. Sprawdź hasło do połączenia zdalnego i spróbuj ponownie.'
   },
 
   // triggers

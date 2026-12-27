@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: '临时',
+    static: '固定',
+    characters: '个字符',
+    sharing: '共享',
+    listening: '监听',
+    ready: '就绪',
+    starting: '正在启动',
+    connecting: '正在连接',
+    incoming: '传入',
+    outgoing: '传出',
+    disconnect: '断开连接',
+    disconnected: '已断开连接',
     history: '访问历史',
     bookmarks: '书签',
     bookmarkCategory: '书签分类',
@@ -625,6 +637,24 @@ const lang = {
     sshServer: 'SSH 服务器',
     mcpServer: 'MCP 服务器',
     fileRenamer: '批量重命名'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: '等待连接',
+    sharingDesktop: '正在共享桌面',
+    unableToStart: '无法启动',
+    remoteListenOnStart: '启动 Electerm 时自动监听',
+    remoteDisconnectViewer: '断开此控制端并继续监听',
+    incorrectStaticPassword: '固定密码错误。',
+    remoteLanRequired: '请将此电脑连接到使用私有 IPv4 地址的局域网。',
+    remoteLanUnavailable: '已保存的局域网地址不可用，请选择其他地址。',
+    remotePrivateIpRequired: '请输入局域网内的私有 IPv4 地址。',
+    openBookmarkInDesktop: '请在 Electerm 桌面版中打开此书签。',
+    connectionEnded: '连接已结束。',
+    remoteTimedOut: 'Electerm Remote 连接超时。',
+    remotePeerDisconnected: '对方电脑已断开连接。',
+    remoteAuthenticationFailed: '身份验证失败，请检查远程连接密码后重试。'
   },
 
   // triggers

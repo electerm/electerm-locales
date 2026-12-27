@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: 'tillfälligt',
+    static: 'fast',
+    characters: 'tecken',
+    sharing: 'delning',
+    listening: 'lyssning',
+    ready: 'Klar',
+    starting: 'Startar',
+    connecting: 'Ansluter',
+    incoming: 'Inkommande',
+    outgoing: 'Utgående',
+    disconnect: 'Koppla från',
+    disconnected: 'Frånkopplad',
     history: 'Historik',
     bookmarks: 'Bokmärken',
     bookmarkCategory: 'Kategori',
@@ -624,6 +636,24 @@ const lang = {
     sshServer: 'SSH-server',
     mcpServer: 'MCP-server',
     fileRenamer: 'Filnamnsbytare'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: 'Väntar på anslutning',
+    sharingDesktop: 'Delar skrivbordet',
+    unableToStart: 'Det gick inte att starta',
+    remoteListenOnStart: 'Börja lyssna efter anslutningar när Electerm öppnas',
+    remoteDisconnectViewer: 'Koppla från den här klienten och fortsätt lyssna',
+    incorrectStaticPassword: 'Det fasta lösenordet är felaktigt.',
+    remoteLanRequired: 'Anslut datorn till ett lokalt nätverk med privata IPv4-adresser.',
+    remoteLanUnavailable: 'Den sparade LAN-adressen är inte tillgänglig. Välj en annan adress.',
+    remotePrivateIpRequired: 'Ange en privat IPv4-adress i det lokala nätverket.',
+    openBookmarkInDesktop: 'Öppna det här bokmärket i skrivbordsappen Electerm.',
+    connectionEnded: 'Anslutningen avslutades.',
+    remoteTimedOut: 'Tidsgränsen för anslutning till Electerm Remote har överskridits.',
+    remotePeerDisconnected: 'Den andra datorn kopplade från.',
+    remoteAuthenticationFailed: 'Autentiseringen misslyckades. Kontrollera lösenordet för fjärranslutningen och försök igen.'
   },
 
   // triggers

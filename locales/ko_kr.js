@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: '임시',
+    static: '고정',
+    characters: '자',
+    sharing: '공유',
+    listening: '연결 수신',
+    ready: '준비됨',
+    starting: '시작 중',
+    connecting: '연결 중',
+    incoming: '수신',
+    outgoing: '발신',
+    disconnect: '연결 끊기',
+    disconnected: '연결 끊김',
     history: '기록',
     bookmarks: '북마크',
     bookmarkCategory: '카테고리',
@@ -625,6 +637,24 @@ const lang = {
     sshServer: 'SSH 서버',
     mcpServer: 'MCP 서버',
     fileRenamer: '파일 이름 일괄 변경'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: '연결 대기 중',
+    sharingDesktop: '데스크톱 공유 중',
+    unableToStart: '시작할 수 없음',
+    remoteListenOnStart: 'Electerm 시작 시 연결 수신 시작',
+    remoteDisconnectViewer: '이 뷰어의 연결을 끊고 계속 연결 대기',
+    incorrectStaticPassword: '고정 암호가 올바르지 않습니다.',
+    remoteLanRequired: '이 컴퓨터를 사설 IPv4 주소를 사용하는 LAN에 연결하세요.',
+    remoteLanUnavailable: '저장된 LAN 주소를 사용할 수 없습니다. 다른 주소를 선택하세요.',
+    remotePrivateIpRequired: 'LAN의 사설 IPv4 주소를 입력하세요.',
+    openBookmarkInDesktop: 'Electerm 데스크톱 앱에서 이 북마크를 여세요.',
+    connectionEnded: '연결이 종료되었습니다.',
+    remoteTimedOut: 'Electerm Remote 연결 시간이 초과되었습니다.',
+    remotePeerDisconnected: '상대 컴퓨터에서 연결을 끊었습니다.',
+    remoteAuthenticationFailed: '인증에 실패했습니다. 원격 연결 암호를 확인하고 다시 시도하세요.'
   },
 
   // triggers

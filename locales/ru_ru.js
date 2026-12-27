@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: 'временный',
+    static: 'постоянный',
+    characters: 'символов',
+    sharing: 'общий доступ',
+    listening: 'прослушивание',
+    ready: 'Готово',
+    starting: 'Запуск',
+    connecting: 'Подключение',
+    incoming: 'Входящее',
+    outgoing: 'Исходящее',
+    disconnect: 'Отключить',
+    disconnected: 'Отключено',
     history: 'История',
     bookmarks: 'Закладки',
     bookmarkCategory: 'Категория',
@@ -625,6 +637,24 @@ const lang = {
     sshServer: 'SSH-сервер',
     mcpServer: 'MCP-сервер',
     fileRenamer: 'Переименование файлов'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: 'Ожидание подключения',
+    sharingDesktop: 'Открыт доступ к рабочему столу',
+    unableToStart: 'Не удалось запустить',
+    remoteListenOnStart: 'Ожидать входящие подключения при запуске Electerm',
+    remoteDisconnectViewer: 'Отключить этого клиента и продолжить ожидание подключений',
+    incorrectStaticPassword: 'Неверный постоянный пароль.',
+    remoteLanRequired: 'Подключите этот компьютер к локальной сети с частными IPv4-адресами.',
+    remoteLanUnavailable: 'Сохранённый адрес в локальной сети недоступен. Выберите другой адрес.',
+    remotePrivateIpRequired: 'Введите частный IPv4-адрес в локальной сети.',
+    openBookmarkInDesktop: 'Откройте эту закладку в настольном приложении Electerm.',
+    connectionEnded: 'Соединение завершено.',
+    remoteTimedOut: 'Время ожидания подключения к Electerm Remote истекло.',
+    remotePeerDisconnected: 'Другой компьютер разорвал соединение.',
+    remoteAuthenticationFailed: 'Ошибка аутентификации. Проверьте пароль для удалённого подключения и повторите попытку.'
   },
 
   // triggers

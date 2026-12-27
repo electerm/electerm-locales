@@ -131,6 +131,18 @@ const lang = {
 
   // common
   common: {
+    temporary: 'temporal',
+    static: 'fija',
+    characters: 'caracteres',
+    sharing: 'uso compartido',
+    listening: 'escucha',
+    ready: 'Listo',
+    starting: 'Iniciando',
+    connecting: 'Conectando',
+    incoming: 'Entrante',
+    outgoing: 'Saliente',
+    disconnect: 'Desconectar',
+    disconnected: 'Desconectado',
     history: 'historial',
     bookmarks: 'marcadores',
     bookmarkCategory: 'categoría',
@@ -626,6 +638,24 @@ const lang = {
     sshServer: 'Servidor SSH',
     mcpServer: 'Servidor MCP',
     fileRenamer: 'Renombrador de archivos'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: 'Esperando una conexión',
+    sharingDesktop: 'Compartiendo el escritorio',
+    unableToStart: 'No se pudo iniciar',
+    remoteListenOnStart: 'Empezar a escuchar conexiones al abrir Electerm',
+    remoteDisconnectViewer: 'Desconectar este visor y seguir escuchando conexiones',
+    incorrectStaticPassword: 'La contraseña fija es incorrecta.',
+    remoteLanRequired: 'Conecta este equipo a una red local que use direcciones IPv4 privadas.',
+    remoteLanUnavailable: 'La dirección de red local guardada no está disponible. Elige otra.',
+    remotePrivateIpRequired: 'Introduce una dirección IPv4 privada de la red local.',
+    openBookmarkInDesktop: 'Abre este marcador en la aplicación de escritorio de Electerm.',
+    connectionEnded: 'La conexión ha finalizado.',
+    remoteTimedOut: 'Se ha agotado el tiempo de espera de Electerm Remote.',
+    remotePeerDisconnected: 'El otro equipo se ha desconectado.',
+    remoteAuthenticationFailed: 'Error de autenticación. Comprueba la contraseña de la conexión remota y vuelve a intentarlo.'
   },
 
   // triggers

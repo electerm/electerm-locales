@@ -130,6 +130,18 @@ const lang = {
 
   // common
   common: {
+    temporary: 'ideiglenes',
+    static: 'állandó',
+    characters: 'karakter',
+    sharing: 'megosztás',
+    listening: 'figyelés',
+    ready: 'Kész',
+    starting: 'Indítás',
+    connecting: 'Csatlakozás',
+    incoming: 'Bejövő',
+    outgoing: 'Kimenő',
+    disconnect: 'Kapcsolat bontása',
+    disconnected: 'Kapcsolat bontva',
     history: 'előzmények',
     bookmarks: 'könyvjelzők',
     bookmarkCategory: 'kategória',
@@ -624,6 +636,24 @@ const lang = {
     sshServer: 'SSH-kiszolgáló',
     mcpServer: 'MCP-kiszolgáló',
     fileRenamer: 'Fájlátnevező'
+  },
+
+  // Electerm Remote
+  electermRemote: {
+    waitingForConnection: 'Várakozás kapcsolatra',
+    sharingDesktop: 'Az asztal megosztása folyamatban',
+    unableToStart: 'Nem sikerült elindítani',
+    remoteListenOnStart: 'Bejövő kapcsolatok figyelése az Electerm indításakor',
+    remoteDisconnectViewer: 'A megtekintő leválasztása és a bejövő kapcsolatok figyelésének folytatása',
+    incorrectStaticPassword: 'Az állandó jelszó helytelen.',
+    remoteLanRequired: 'Csatlakoztassa a számítógépet privát IPv4-címeket használó helyi hálózathoz.',
+    remoteLanUnavailable: 'A mentett helyi hálózati cím nem érhető el. Válasszon másik címet.',
+    remotePrivateIpRequired: 'Adjon meg egy privát IPv4-címet a helyi hálózaton.',
+    openBookmarkInDesktop: 'Nyissa meg ezt a könyvjelzőt az Electerm asztali alkalmazásban.',
+    connectionEnded: 'A kapcsolat véget ért.',
+    remoteTimedOut: 'Az Electerm Remote kapcsolódási ideje lejárt.',
+    remotePeerDisconnected: 'A másik számítógép bontotta a kapcsolatot.',
+    remoteAuthenticationFailed: 'Sikertelen hitelesítés. Ellenőrizze a távoli kapcsolat jelszavát, és próbálja újra.'
   },
 
   // triggers
