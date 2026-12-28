@@ -339,7 +339,7 @@ const lang = {
     terminalBell: 'Terminal bell',
     terminalBellTabIcon: 'Tab icon only',
     terminalBellTabIconAndDesktop: 'Tab icon + desktop notification',
-    terminalBellTip: 'Desktop notifications are only shown when the Electerm window is minimized or loses focus.',
+    terminalBellTip: 'Desktop notifications are only shown when the Electerm window is minimized or loses focus. They can include messages sent by programs in the terminal.',
     monitorBar: 'monitor bar',
     disableConfirmForLargeClipboardContent: 'disable confirm for large clipboard content',
     mouseEventsRequireAlt: 'mouse event requires alt key',

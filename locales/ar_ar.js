@@ -340,7 +340,7 @@ const lang = {
     terminalBell: 'جرس الطرفية',
     terminalBellTabIcon: 'أيقونة علامة التبويب فقط',
     terminalBellTabIconAndDesktop: 'أيقونة علامة التبويب وإشعار سطح المكتب',
-    terminalBellTip: 'لا تظهر إشعارات سطح المكتب إلا عند تصغير نافذة Electerm أو فقدانها التركيز.',
+    terminalBellTip: 'لا تظهر إشعارات سطح المكتب إلا عند تصغير نافذة Electerm أو فقدانها التركيز. وقد تتضمن رسائل ترسلها البرامج العاملة في الطرفية.',
     monitorBar: 'شريط المراقبة',
     disableConfirmForLargeClipboardContent: 'تعطيل التأكيد لمحتوى الحافظة الكبير',
     mouseEventsRequireAlt: 'أحداث الماوس تتطلب مفتاح Alt',

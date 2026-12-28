@@ -340,7 +340,7 @@ const lang = {
     terminalBell: 'Cloche du terminal',
     terminalBellTabIcon: 'Icône de l’onglet uniquement',
     terminalBellTabIconAndDesktop: 'Icône de l’onglet et notification sur le bureau',
-    terminalBellTip: 'Les notifications sur le bureau ne s’affichent que si la fenêtre d’Electerm est réduite ou inactive.',
+    terminalBellTip: 'Les notifications sur le bureau ne s’affichent que si la fenêtre d’Electerm est réduite ou inactive. Elles peuvent inclure des messages envoyés par les programmes du terminal.',
     monitorBar: 'barre de surveillance',
     disableConfirmForLargeClipboardContent: 'désactiver la confirmation pour le contenu volumineux du presse-papiers',
     mouseEventsRequireAlt: 'les événements de souris nécessitent la touche Alt',

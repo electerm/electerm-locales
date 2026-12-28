@@ -327,7 +327,7 @@ const lang = {
     terminalBell: 'Terminalglocke',
     terminalBellTabIcon: 'Nur Tab-Symbol',
     terminalBellTabIconAndDesktop: 'Tab-Symbol und Desktop-Benachrichtigung',
-    terminalBellTip: 'Desktop-Benachrichtigungen erscheinen nur, wenn das Electerm-Fenster minimiert ist oder nicht im Fokus steht.',
+    terminalBellTip: 'Desktop-Benachrichtigungen erscheinen nur, wenn das Electerm-Fenster minimiert ist oder nicht im Fokus steht. Sie können Nachrichten enthalten, die von Programmen im Terminal gesendet werden.',
     monitorBar: 'Monitorleiste',
     disableConfirmForLargeClipboardContent: 'Bestätigung für große Zwischenablageinhalte deaktivieren',
     mouseEventsRequireAlt: 'Mausereignisse erfordern die Alt-Taste',

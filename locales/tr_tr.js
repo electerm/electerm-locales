@@ -340,7 +340,7 @@ const lang = {
     terminalBell: 'Terminal zili',
     terminalBellTabIcon: 'Yalnızca sekme simgesi',
     terminalBellTabIconAndDesktop: 'Sekme simgesi ve masaüstü bildirimi',
-    terminalBellTip: 'Masaüstü bildirimleri yalnızca Electerm penceresi simge durumuna küçültüldüğünde veya odakta olmadığında gösterilir.',
+    terminalBellTip: 'Masaüstü bildirimleri yalnızca Electerm penceresi simge durumuna küçültüldüğünde veya odakta olmadığında gösterilir. Terminaldeki programların gönderdiği iletileri içerebilirler.',
     monitorBar: 'izleme çubuğu',
     disableConfirmForLargeClipboardContent: 'büyük pano içeriği için onayı devre dışı bırak',
     mouseEventsRequireAlt: 'fare olayları Alt tuşunu gerektirir',

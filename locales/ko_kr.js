@@ -340,7 +340,7 @@ const lang = {
     terminalBell: '터미널 벨',
     terminalBellTabIcon: '탭 아이콘만 표시',
     terminalBellTabIconAndDesktop: '탭 아이콘 및 데스크톱 알림',
-    terminalBellTip: 'Electerm 창이 최소화되거나 포커스를 잃은 경우에만 데스크톱 알림이 표시됩니다.',
+    terminalBellTip: 'Electerm 창이 최소화되거나 포커스를 잃은 경우에만 데스크톱 알림이 표시됩니다. 터미널에서 실행 중인 프로그램이 보낸 메시지가 포함될 수 있습니다.',
     monitorBar: '모니터 바',
     disableConfirmForLargeClipboardContent: '큰 클립보드 내용 붙여넣기 확인 비활성화',
     mouseEventsRequireAlt: '마우스 이벤트에는 Alt 키가 필요합니다',

@@ -340,7 +340,7 @@ const lang = {
     terminalBell: 'ターミナルのベル',
     terminalBellTabIcon: 'タブのアイコンのみ',
     terminalBellTabIconAndDesktop: 'タブのアイコンとデスクトップ通知',
-    terminalBellTip: 'デスクトップ通知は、Electerm のウィンドウが最小化されているか、フォーカスが外れている場合にのみ表示されます。',
+    terminalBellTip: 'デスクトップ通知は、Electerm のウィンドウが最小化されているか、フォーカスが外れている場合にのみ表示されます。ターミナル内のプログラムが送信したメッセージが含まれることがあります。',
     monitorBar: 'モニターバー',
     disableConfirmForLargeClipboardContent: '大きなクリップボード内容の貼り付け確認を無効にする',
     mouseEventsRequireAlt: 'マウスイベントには Alt キーが必要です',

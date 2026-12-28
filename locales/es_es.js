@@ -341,7 +341,7 @@ const lang = {
     terminalBell: 'Campana del terminal',
     terminalBellTabIcon: 'Solo el icono de la pestaña',
     terminalBellTabIconAndDesktop: 'Icono de la pestaña y notificación de escritorio',
-    terminalBellTip: 'Las notificaciones de escritorio solo se muestran cuando la ventana de Electerm está minimizada o no tiene el foco.',
+    terminalBellTip: 'Las notificaciones de escritorio solo se muestran cuando la ventana de Electerm está minimizada o no tiene el foco. Pueden incluir mensajes enviados por programas del terminal.',
     monitorBar: 'barra de monitoreo',
     disableConfirmForLargeClipboardContent: 'desactivar la confirmación para contenido grande del portapapeles',
     mouseEventsRequireAlt: 'los eventos del ratón requieren la tecla Alt',

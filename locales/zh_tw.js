@@ -340,7 +340,7 @@ const lang = {
     terminalBell: '終端響鈴',
     terminalBellTabIcon: '僅顯示分頁圖示',
     terminalBellTabIconAndDesktop: '分頁圖示和桌面通知',
-    terminalBellTip: '只有在 Electerm 視窗最小化或失去焦點時，才會顯示桌面通知。',
+    terminalBellTip: '只有在 Electerm 視窗最小化或失去焦點時，才會顯示桌面通知。通知可能包含終端機中的程式傳送的訊息。',
     monitorBar: '監控列',
     disableConfirmForLargeClipboardContent: '禁用大段剪貼簿內容貼上確認',
     mouseEventsRequireAlt: '滑鼠事件需要按下 Alt 鍵',

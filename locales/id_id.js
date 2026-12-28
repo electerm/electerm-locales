@@ -339,7 +339,7 @@ const lang = {
     terminalBell: 'Bel terminal',
     terminalBellTabIcon: 'Hanya ikon tab',
     terminalBellTabIconAndDesktop: 'Ikon tab dan notifikasi desktop',
-    terminalBellTip: 'Notifikasi desktop hanya muncul saat jendela Electerm diminimalkan atau tidak dalam fokus.',
+    terminalBellTip: 'Notifikasi desktop hanya muncul saat jendela Electerm diminimalkan atau tidak dalam fokus. Notifikasi dapat memuat pesan yang dikirim oleh program di terminal.',
     monitorBar: 'bilah monitor',
     disableConfirmForLargeClipboardContent: 'nonaktifkan konfirmasi untuk konten papan klip besar',
     mouseEventsRequireAlt: 'peristiwa mouse memerlukan tombol Alt',

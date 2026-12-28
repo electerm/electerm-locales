@@ -340,7 +340,7 @@ const lang = {
     terminalBell: 'Campainha do terminal',
     terminalBellTabIcon: 'Apenas ícone da aba',
     terminalBellTabIconAndDesktop: 'Ícone da aba e notificação na área de trabalho',
-    terminalBellTip: 'As notificações na área de trabalho só aparecem quando a janela do Electerm está minimizada ou sem foco.',
+    terminalBellTip: 'As notificações na área de trabalho só aparecem quando a janela do Electerm está minimizada ou sem foco. Elas podem incluir mensagens enviadas por programas no terminal.',
     monitorBar: 'barra de monitoramento',
     disableConfirmForLargeClipboardContent: 'desativar a confirmação para conteúdo grande da área de transferência',
     mouseEventsRequireAlt: 'eventos de mouse exigem a tecla Alt',

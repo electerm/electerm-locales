@@ -339,7 +339,7 @@ const lang = {
     terminalBell: 'Terminalsignal',
     terminalBellTabIcon: 'Endast flikikon',
     terminalBellTabIconAndDesktop: 'Flikikon + skrivbordsavisering',
-    terminalBellTip: 'Skrivbordsaviseringar visas bara när Electerm-fönstret är minimerat eller tappar fokus.',
+    terminalBellTip: 'Skrivbordsaviseringar visas bara när Electerm-fönstret är minimerat eller tappar fokus. De kan innehålla meddelanden som skickats av program i terminalen.',
     monitorBar: 'Övervakningsfält',
     disableConfirmForLargeClipboardContent: 'Inaktivera bekräftelse vid stort urklipp',
     mouseEventsRequireAlt: 'Mushändelser kräver Alt-tangenten',

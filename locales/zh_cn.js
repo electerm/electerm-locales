@@ -340,7 +340,7 @@ const lang = {
     terminalBell: '终端响铃',
     terminalBellTabIcon: '仅显示标签页图标',
     terminalBellTabIconAndDesktop: '标签页图标和桌面通知',
-    terminalBellTip: '仅当 Electerm 窗口最小化或失去焦点时，才会显示桌面通知。',
+    terminalBellTip: '仅当 Electerm 窗口最小化或失去焦点时，才会显示桌面通知。通知可能包含终端中的程序发送的消息。',
     monitorBar: '监控栏',
     disableConfirmForLargeClipboardContent: '禁用大段剪贴板内容粘贴确认',
     mouseEventsRequireAlt: '鼠标事件需要按下 Alt 键',

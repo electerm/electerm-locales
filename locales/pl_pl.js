@@ -339,7 +339,7 @@ const lang = {
     terminalBell: 'Dzwonek terminala',
     terminalBellTabIcon: 'Tylko ikona karty',
     terminalBellTabIconAndDesktop: 'Ikona karty i powiadomienie na pulpicie',
-    terminalBellTip: 'Powiadomienia na pulpicie pojawiają się tylko wtedy, gdy okno Electerm jest zminimalizowane lub nieaktywne.',
+    terminalBellTip: 'Powiadomienia na pulpicie pojawiają się tylko wtedy, gdy okno Electerm jest zminimalizowane lub nieaktywne. Mogą zawierać wiadomości wysłane przez programy w terminalu.',
     monitorBar: 'pasek monitorowania',
     disableConfirmForLargeClipboardContent: 'wyłącz potwierdzanie dla dużej zawartości schowka',
     mouseEventsRequireAlt: 'zdarzenia myszy wymagają klawisza Alt',

@@ -339,7 +339,7 @@ const lang = {
     terminalBell: 'Terminálcsengő',
     terminalBellTabIcon: 'Csak ikon a lapon',
     terminalBellTabIconAndDesktop: 'Ikon a lapon és asztali értesítés',
-    terminalBellTip: 'Az asztali értesítések csak akkor jelennek meg, ha az Electerm ablaka kis méretre van állítva vagy nincs fókuszban.',
+    terminalBellTip: 'Az asztali értesítések csak akkor jelennek meg, ha az Electerm ablaka kis méretre van állítva vagy nincs fókuszban. Tartalmazhatják a terminálban futó programok által küldött üzeneteket.',
     monitorBar: 'monitor sáv',
     disableConfirmForLargeClipboardContent: 'nagy vágólap-tartalom megerősítésének letiltása',
     mouseEventsRequireAlt: 'az egér eseményeihez Alt billentyű szükséges',
