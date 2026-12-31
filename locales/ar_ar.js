@@ -306,6 +306,7 @@ const lang = {
     editorTip: 'أمر أو مسار المحرر',
     cursorStyle: 'نمط المؤشر',
     confirmBeforeExit: 'تأكيد قبل الخروج',
+    confirmBeforeCloseTab: 'طلب التأكيد قبل إغلاق علامة تبويب ذات اتصال نشط',
     initDefaultTabOnStart: 'فتح علامة التبويب الافتراضية عند بدء التطبيق',
     screenReaderMode: 'دعم قارئ الشاشة في المحطة',
     makeItPortable: 'اجعله محمولًا',

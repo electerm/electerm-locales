@@ -305,6 +305,7 @@ const lang = {
     editorTip: 'Kommando eller sökväg till redigerare',
     cursorStyle: 'Markörstil',
     confirmBeforeExit: 'Bekräfta före avslut',
+    confirmBeforeCloseTab: 'Begär bekräftelse innan en flik med en aktiv anslutning stängs',
     initDefaultTabOnStart: 'Öppna standardfliken vid start',
     screenReaderMode: 'Aktivera stöd för skärmläsare i terminalen',
     makeItPortable: 'Gör portabel',

@@ -306,6 +306,7 @@ const lang = {
     editorTip: 'editörün komutu veya yolu',
     cursorStyle: 'imleç tarzı',
     confirmBeforeExit: 'Çıkmadan önce onaylayın',
+    confirmBeforeCloseTab: 'Etkin bağlantısı olan bir sekmeyi kapatmadan önce onay iste',
     initDefaultTabOnStart: 'Başlangıçta varsayılan sekmeyi aç',
     screenReaderMode: 'Terminalde ekran okuyucu desteğini etkinleştir',
     makeItPortable: 'Taşınabilir Yapın',

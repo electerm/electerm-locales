@@ -306,6 +306,7 @@ const lang = {
     editorTip: 'エディタのコマンドまたはパス',
     cursorStyle: 'カーソルスタイル',
     confirmBeforeExit: '終了前に確認してください',
+    confirmBeforeCloseTab: '接続中のタブを閉じる前に確認する',
     initDefaultTabOnStart: 'アプリの起動時に既定のタブを開く',
     screenReaderMode: 'ターミナルのスクリーンリーダーをサポートします',
     makeItPortable: 'ポータブルにします',

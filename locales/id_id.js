@@ -305,6 +305,7 @@ const lang = {
     editorTip: 'perintah atau jalur editor',
     cursorStyle: 'gaya kursor',
     confirmBeforeExit: 'konfirmasi sebelum keluar',
+    confirmBeforeCloseTab: 'Minta konfirmasi sebelum menutup tab dengan koneksi aktif',
     initDefaultTabOnStart: 'Buka tab bawaan saat aplikasi dimulai',
     screenReaderMode: 'dukung pembaca layar di terminal',
     makeItPortable: 'buat portabel',

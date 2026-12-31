@@ -306,6 +306,7 @@ const lang = {
     editorTip: '編輯器的命令或路徑',
     cursorStyle: '游標樣式',
     confirmBeforeExit: '退出前確認',
+    confirmBeforeCloseTab: '關閉已連線的分頁前確認',
     initDefaultTabOnStart: '應用程式啟動時開啟預設分頁',
     screenReaderMode: '在終端機中支援螢幕閱讀器',
     makeItPortable: '設為可攜式',

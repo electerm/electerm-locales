@@ -306,6 +306,7 @@ const lang = {
     editorTip: '에디터의 커맨드 및 경로',
     cursorStyle: '커서 모양',
     confirmBeforeExit: '종료하기 전에 확인',
+    confirmBeforeCloseTab: '연결된 탭을 닫기 전에 확인',
     initDefaultTabOnStart: '앱 시작 시 기본 탭 열기',
     screenReaderMode: '터미널에서 화면 리더를 지원합니다',
     makeItPortable: '휴대용으로 만들기',

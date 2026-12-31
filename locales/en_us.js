@@ -305,6 +305,7 @@ const lang = {
     editorTip: 'editor\'s command or path',
     cursorStyle: 'cursor style',
     confirmBeforeExit: 'confirm before exit',
+    confirmBeforeCloseTab: 'confirm before closing a connected tab',
     initDefaultTabOnStart: 'Open the default tab on startup',
     screenReaderMode: 'Enable screen reader support in the terminal',
     makeItPortable: 'make it portable',
