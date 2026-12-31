@@ -305,6 +305,7 @@ const lang = {
     editorTip: 'Polecenie lub ścieżka edytora',
     cursorStyle: 'Styl kursora',
     confirmBeforeExit: 'Potwierdź przed wyjściem',
+    confirmBeforeCloseTab: 'Pytaj o potwierdzenie przed zamknięciem karty z aktywnym połączeniem',
     initDefaultTabOnStart: 'Otwórz domyślną kartę przy starcie',
     screenReaderMode: 'Wsparcie czytnika ekranu w terminalu',
     makeItPortable: 'Uczyń przenośnym',

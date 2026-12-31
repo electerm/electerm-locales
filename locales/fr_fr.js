@@ -306,6 +306,7 @@ const lang = {
     editorTip: 'Commande ou chemin de l\'éditeur',
     cursorStyle: 'style du curseur',
     confirmBeforeExit: 'Confirmer avant la sortie',
+    confirmBeforeCloseTab: 'Demander confirmation avant de fermer un onglet avec une connexion active',
     initDefaultTabOnStart: 'Ouvrir l’onglet par défaut au démarrage',
     screenReaderMode: 'Activer la prise en charge des lecteurs d’écran dans le terminal',
     makeItPortable: 'rendre le portable',

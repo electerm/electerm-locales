@@ -305,6 +305,7 @@ const lang = {
     editorTip: 'a szerkesztő parancsa vagy elérési útja',
     cursorStyle: 'kurzor stílusa',
     confirmBeforeExit: 'megerősítés kilépés előtt',
+    confirmBeforeCloseTab: 'Megerősítés kérése aktív kapcsolattal rendelkező lap bezárása előtt',
     initDefaultTabOnStart: 'alapértelmezett lap megnyitása indításkor',
     screenReaderMode: 'képernyőolvasó támogatása a terminálban',
     makeItPortable: 'hordozhatóvá alakítás',

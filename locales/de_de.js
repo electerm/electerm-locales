@@ -293,6 +293,7 @@ const lang = {
     editorTip: 'Editor Befehl oder Pfad',
     cursorStyle: 'Cursor-Stil',
     confirmBeforeExit: 'Vor dem Beenden bestätigen',
+    confirmBeforeCloseTab: 'Vor dem Schließen eines Tabs mit aktiver Verbindung nachfragen',
     initDefaultTabOnStart: 'Standardtab beim Start öffnen',
     screenReaderMode: 'Bildschirmlesegerät im Terminal unterstützen',
     makeItPortable: 'Portabel machen',

@@ -306,6 +306,7 @@ const lang = {
     editorTip: '编辑器的命令或路径',
     cursorStyle: '光标风格',
     confirmBeforeExit: '退出前确认',
+    confirmBeforeCloseTab: '关闭已连接的标签页前确认',
     initDefaultTabOnStart: '应用启动时打开默认选项卡',
     screenReaderMode: '终端中支持屏幕阅读器',
     makeItPortable: '使其便携',
