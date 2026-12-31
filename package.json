@@ -53,7 +53,7 @@
     "brace-expansion": "^1.1.22",
     "cross-spawn": "^7.0.6",
     "flatted": "^3.4.4",
-    "js-yaml": "^4.3.2",
+    "js-yaml": "^4.3.3",
     "minimatch": "^3.1.5",
     "socks": "^2.8.11",
     "word-wrap": "^1.2.5",
